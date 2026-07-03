@@ -43,9 +43,9 @@ Our morning was already made. We tried to check the original target location any
 
 Next, we ended up making stops at several ponds that were adjacent to each other. At Starý Vdovec, there were some Great Cormorants (**80**) and Common Terns (**81**), and a Red Kite (**82**) that flew over. Inga also noticed a flycatcher that sounded different, a Spotted Flycatcher (**83**). At Nový Vdovec, we stopped at two locations. At the first, I saw my first Great Crested Grebes (**84**) of the day and a couple of Marsh Tits (**85**) that were busy bringing food to their nest. At the second, I got my first Mute Swans (**86**). Soon after we departed from this pond, we came across a drained pond which now had a small stream of water coming in, forming what looked like an amazing spot for waders. We stopped yet again, and sure enough, we could see tens and tens of waders. 
 
-<img src="featured-group.webp" width="49%" />
+<img src="featured-group.webp" alt="" width="49%" />
 
-<img src="dedication.webp" width="49%" />
+<img src="dedication.webp" alt="" width="49%" />
 
 Right as I got out of the car, I heard the striking flight call of Common Greenshanks (**87**) and saw some waders flying off to the far end. The problem was, none of us had scopes. The sun was shining bright and helped combat the cold winds, but right now was kind of a nuisance. We were on the wrong side of the waders and had a hard time observing them. Nevertheless, we realised that a large majority of them were Wood Sandpipers (**88**), while there were a handful of Little Ringed Plovers too. I had by now enough experience birding Czech fishponds alone with no scope, so I utilised my tactic of taking loads and loads of pictures. This itself proved a bit difficult because of the sun, but I managed somewhat. Later, as I analysed the photos, I noticed 3 stints among the sandpipers. The photos were poor to decide between Little and Temminck’s although it seemed more like the latter. I eventually found another photo in which the bird was in a slightly different position. From this, the bird seemed to be quite dark overall with a fairly distinct breast band, suggesting, with decent confidence, Temminck’s Stint (**89**).
 
@@ -67,9 +67,9 @@ The third grebe was still missing, but I was almost certain that we would get on
 
 I wasn’t done, though. I was hopeful for some crakes and owls, and perhaps even quails. I headed to Čejkovický pond, ears alert all the way. There were some funny sounds, but none that I could link to a bird. It was now completely dark, and due to a mishap earlier that day with the holster for my bike light, I had to use to my phone torch and move along slowly. At Čejkovický pond, I put down my bag, leaned back against it and looked up at the clear sky glittered with stars while listening to the birds (for there was still decent activity). The white glitter on black velvet was inviting me for philosophical reflection but I had to turn down the offer. After a few minutes, I tried playbacks of different crakes (with gaps in between), and finally a Water Rail (**117**) sang back from a long way away. There is a small part of me that fears it was simply a hallucination though, as it responded just once.
 
-<img src="cant-stop.webp" width="49%" />
+<img src="cant-stop.webp" alt="" width="49%" />
 
-<img src="flightontrail.webp" width="49%" />
+<img src="flightontrail.webp" alt="" width="49%" />
 
 It was getting late. It was now 2230, and I decided to try to fix the light holster to have some chance of sticking to my plan on time. It worked, and I was now flying along the trail to Novohaklovský pond. There was nothing new there except for some very loud and energetic frogs. When I got to the edge of the fields before Branišovský forest, I stopped for a bit to listen. And I heard Long-eared Owls (**118**). It was another surprise, as I wasn’t expecting them here. There were at least 3 owls calling and responding to each other. It turned out well that I got them here, as I didn’t end up hearing any in the forest which was what I had planned on. As I cycled through the forest, due to the stories I had learned of recently, I couldn’t help but imagine stumbling upon a dead body hanging from a tree. It wasn’t so much a scary thought as it was distracting.
 
@@ -77,9 +77,9 @@ I got to the fields beside uni by 2310, in a state of total confusion. Just befo
 
 Anyway, I moved on, exhausted. Frogs were partying somewhere, making me think of crakes. However, apart from a nightingale that gave a short section of its song, the rest of the Day was uneventful. I parked my bike at 2349 and walked around the campus looking for the resident owl, but again with no luck. So, finally, at 0000 I stopped my final checklist and went up to my room. I took a long warm shower and also made sure to eat something before crashing. 
 
-<img src="quaint-house.webp" width="99%" />
+<img src="quaint-house.webp" alt="" width="99%" />
 
-<img src="aesthetic-field.webp" width="99%" />
+<img src="aesthetic-field.webp" alt="" width="99%" />
 
 Global Big Day 2021 was my best Big Day yet. I enjoyed the endurance-style challenge of being out for as long as possible, and I intend to step it up a notch or two in the following years. I ended up with 118 species in 24 hours (though I did only 19.5 hours of birding) and ranked 7th in the country, which is not too shabby at all! A lot more Czechs have now started using eBird so it speaks to at least something. Honza ranked second (125 species) which was a surprise to me, but this year his focus was restricted to his region of Central Bohemia. Regardless, I am quite pleased at how close I came! I had immense fun birding alone as well as with my friends. I got to see great species, even some lifers. Yes, I did miss out on some pretty common species, but that’s how it goes, one will always miss something. At the end of the day, being able to spend this much time with birds with no other worry in the world is all I can ask for. 
 

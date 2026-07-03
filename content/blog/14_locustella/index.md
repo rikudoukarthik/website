@@ -55,7 +55,7 @@ Over the course of the next two years, knowledge about this species grew rapidly
 
 <div style="text-align: center;">
 <figure>
-    <img src="featured.jpeg" align="middle">
+    <img src="old-uncompressed-banner.jpeg" align="middle">
     <figcaption>Current known distribution of West Himalayan Bush Warbler. Map by Chintan Sheth, Ashwin Viswanathan and Karthik Thrikkadeeri.</figcaption>
 </figure>
 </div>

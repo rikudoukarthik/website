@@ -45,19 +45,19 @@ It had gone down to at least -2$^\circ$C though, and my sleeping bag and boots a
 
 We then headed to the Volary area and started off on a 10 km walk. The closest thing to a rule in Šumava is that to see something spectacular requires a lot of walking. It’s a one-way relationship though, as we walked the 10 km in 2h45m and the highlight was a *Daphne mezereum* in flower (commonly known as February Daphne, it spoke to the madness of this spring). It was now 13:00 and we got some lunch from a nearby Chinese restaurant, then went to a particularly nice meadow near Stožec that sat elevated, overlooking some forests and more hills to the south. 
 
-<img src="frost-bag.jpg" width="49%" />
+<img src="frost-bag.jpg" alt="" width="49%" />
 
-<img src="frost-boots.jpg" width="49%" />
+<img src="frost-boots.jpg" alt="" width="49%" />
 
-<img src="bark-beetles.jpg" width="49%" />
+<img src="bark-beetles.jpg" alt="" width="49%" />
 
-<img src="noodles.webp" width="49%" />
+<img src="noodles.webp" alt="" width="49%" />
 
 Here, the lawn chairs came out once again and we ate lunch whilst keeping an eye (or four) out for migrating birds. We attended a seminar from Charles University in between. The direct sun was very welcome, and the shade and wind a cold dread. However, I had not taken my sunglasses with me and the sun was a bit of a bother on more than one occasion. We also noticed something funny about the sun: at about [14:00 when we started](https://ebird.org/checklist/S86628261), the sun was strangely leaning quite a bit towards the east, and in the 3 hours that we sat there, it seemed to race along the sky to a more appropriate westerly position. The migration watch was overall a great experience. I had never tried something like this before. Highlights were a White-tailed Eagle (not much water nearby) and a migrating Eurasian Hobby (FoY). 
 
-<img src="migrant-watch.webp" width="49%" />
+<img src="migrant-watch.webp" alt="" width="49%" />
 
-<img src="migrant-watch2.webp" width="49%" />
+<img src="migrant-watch2.webp" alt="" width="49%" />
 
 We then got to Stožec and headed off on a valiant effort for some owls and grouses. We [started at 17:30](https://ebird.org/checklist/S86512350) and walked another 10 km in about 4 hours, [ending by 21:30](https://ebird.org/checklist/S86512127) to be well-rested the next morning. A short playback for the Hazel Grouse did the trick, and we heard a bird respond (lifer #1), [calling 5–7 times](https://macaulaylibrary.org/asset/335864471). Although we hid low behind a bank and the bird must not have been more than 20 m away, we could not see it. Nevertheless, we were very happy and it revived our spirits. We didn’t have as much luck with owls though. Three main targets were the Eurasian Pygmy-Owl, Boreal Owl and Ural Owl. Honza tried his best to attract the former with his whistling and we checked spots where he had seen them in the past, but to no avail. We did, however, get at least 5 Eurasian Woodcocks (lifer #2) that roded overhead giving their strange calls, and at least 3 Common Snipes that were winnowing with the amazing sounds produced by their tail feathers.
 
@@ -67,9 +67,9 @@ So all in all, quite a satisfactory session, signed off by a full moon with a ri
 
 I carried just my water bottle and an apple. We [started at 03:00](https://ebird.org/checklist/S86542833) and immediately heard a Boreal Owl (lifer #3) calling way off in the distance. We got more individuals later, as well as a couple of woodcocks. Most of our focus, however, was on the walk. We made extremely good progress in the first section of the route (on tarmac and with constant but slight altitude gain), covering around 7–8 km in 2 hours. Then came the second section of 2–3 km, which was a regular trail up to one of the peaks of the mountain, and a very steep climb. We were still lucky though, as most of the snow and ice had melted away (Honza had had it worse in the past). Towards the end, we were taking maybe 10 steps every minute. 
 
-<img src="hike-grouse.webp" width="49%" />
+<img src="hike-grouse.webp" alt="" width="49%" />
 
-<img src="german-hills.webp" width="49%" />
+<img src="german-hills.webp" alt="" width="49%" />
 
 The horizon hinted of the sun at us in a fine pink strip kissing the horizon. Once, something huge flew off from near us. Light was arriving and treecreepers, robins, thrushes and tits were alive with chatter, seemingly edging us onward. We finally made it to the spot, and I went for my water and apple. Honza immediately pointed to the call of a Ring Ouzel (lifer #4) coming from the base of some short spruces. It was a great addition, but our eyes and ears were on the prize. The pink in the east was diffusing and the incredible scenery all around was taking on colour. As we sat there, we heard something large fly near us once again.
 
@@ -81,9 +81,9 @@ We were overjoyed with the 5 or so individuals we saw and/or heard. The 10 km wa
 
 <iframe src="https://macaulaylibrary.org/asset/398405881/embed" height="515" width="640" frameborder="0" allowfullscreen></iframe>
 
-<img src="cap-drop.webp" width="49%" />
+<img src="cap-drop.webp" alt="" width="49%" />
 
-<img src="down-slow.webp" width="49%" />
+<img src="down-slow.webp" alt="" width="49%" />
 
 On the walk back, we were all smiles and took it slow. We even got a fleeting glimpse of a Eurasian Nutcracker (lifer #6) in flight. We stopped to enjoy a slim Vltava that had carved its way beautifully. I refilled my empty water bottle and recharged myself with the sweet water. We talked birds, Big Days and life. We made it to the car by 09:15, and took some time to organise our stuff. It was now warm enough to wear just a T-shirt, and so I did. We had some breakfast and soon departed. We were both by now visibly exhausted. We stopped at a small pond on the way for a short while, then Honza dropped me off at the university.
 

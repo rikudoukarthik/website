@@ -24,7 +24,7 @@ Deserving of Wanted posters, IMO.
 
 A selection of my many avatars from the undergrad years.
 
-![](Evolution01_Christ_featured.png)
+![](Evolution01_Christ.png)
 
 ## Timeskip
 
