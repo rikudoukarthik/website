@@ -125,7 +125,7 @@ It was only fitting, then, that the first-ever full concert I attended was a Dav
 > <iframe width="600" height="350" src="https://www.youtube.com/embed/9h8NDB1nNOg?si=s6Qz60CJHQBIiiN_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
 > </iframe>
 
-Reminders are always been useful on the journey with intentionality. This time, the reminder came as a powerful album of meaning by another 27-year-old, whose trains of thought often look and sound similar to my own. Most important to Dave was taking his slow, sweet time with this project of substance. His friend said it best: can't rush greatness.
+Reminders are always useful on the journey with intentionality. This time, the reminder came as a powerful album of meaning by another 27-year-old, whose trains of thought often look and sound similar to my own. Most important to Dave was taking his slow, sweet time with this project of substance. His friend said it best: can't rush greatness.
 
 <figure>
 <img src="dave_vinyl.jpg" alt="In other fragmented news, a potential passion that I am unlikely to end up pursuing. I bought vinyls of both Dave’s and J. Cole’s albums within days of their release, but I don’t have my own player yet. I find this older technology awesome, but internet rabbitholes still haven’t been able to help me figure out how it all works." />
