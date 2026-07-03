@@ -24,7 +24,7 @@ tags:
 
 <div style="text-align: center;">
 <figure>
-    <img src="featured.jpg" align="middle">
+    <img src="old-uncompressed-banner.jpg" align="middle">
     <figcaption>Snowstorm in Baton Rouge, 21 January 2025.</figcaption>
 </figure>
 </div>
