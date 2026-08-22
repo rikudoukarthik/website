@@ -34,5 +34,7 @@ links:
   url: https://github.com/rikudoukarthik/slide-decks/tree/main/2026_AOS_SoIB
 show_post_time: false
 ---
+
+![](featured.png)
   
 Oral Presentation in the Public Engagement & Citizen Science session of AOS 2026, where I discuss the State of India's Birds 2023 effort

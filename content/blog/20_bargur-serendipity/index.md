@@ -45,7 +45,7 @@ Towards the end of the Tattakarai range, I stopped for a photo op, and spotted a
 I looked down at the valley and saw this really humble white painted building with a blue patch of paint announcing the name. On searching for the way to get down there, I found a solitary dirt track full peppered with rocks of various shapes and sizes, and of course, very slippery pale soil. At this point in time, Rogue was still relatively young (new I mean), so I hesitated on whether or not to try going down. I finally reached the building and caught sight of two men who were watching over the cattle but on my arrival had turned to me and my bike with a completely perplexed look on their faces.
 
 ![](05_bargur2.jpg)
-![](05_bargur3_featured.jpg)
+![](05_bargur3.jpg)
 
 I initiated conversation and soon realised they only knew Tamil, which, to the dismay of all my fellow *Palakkadans*, I didn't know. I did know Malayalam though, and our rocky conversation still ended up being very enriching. I learnt that there was one other such station around 50 km away. They bred the cattle in Barguru and once the bulls came of age, took them to the second station for artificial insemination. Together they housed around 60 cattle and 20 bulls, they said.
 

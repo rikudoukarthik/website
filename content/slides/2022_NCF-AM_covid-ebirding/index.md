@@ -34,4 +34,6 @@ show_post_time: false
 ---
 
 
+![](featured.png)
+
 For more details, see an older but longer presentation of the same study [here](https://kartrick.com/slides/2022_ioc-covid-ebirding/).

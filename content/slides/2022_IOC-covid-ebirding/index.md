@@ -33,6 +33,7 @@ links:
 show_post_time: false
 ---
 
+![](featured.png)
 
 ## Abstract:
 
