@@ -9,10 +9,8 @@
 .DS_Store
 Thumbs.db
 
-/public/
-/resources/
-
-.hugo_build.lock
+# locally rendered site
+_site/
 
 # eBird data
 ebird_*.zip

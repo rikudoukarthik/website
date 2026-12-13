@@ -1,20 +1,18 @@
- [build]
-command = 'hugo'
-publish = 'public'
-[build.environment]
-HUGO_VERSION = '0.111.3'
+[build]
+  command = "quarto render"
+  publish = "_site"
 
+[[plugins]]
+  package = "@quarto/netlify-plugin-quarto"
 
-[context]
 [context.branch-deploy]
-command = 'hugo -F -b $DEPLOY_PRIME_URL'
+  command = "quarto render"
 
 [context.deploy-preview]
-command = 'hugo -F -b $DEPLOY_PRIME_URL'
+  command = "quarto render"
 
 [context.production]
-[context.production.environment]
-HUGO_ENV = 'production'
+  command = "quarto render"
 
 [[redirects]]
   from = "https://kartrick.rbind.io/*"

@@ -1,0 +1,105 @@
+/*-- scss:defaults --*/
+
+// Gemini-assisted code that merged previous 2 SCSS files from Hugo Apero
+
+// 1. Silvia-Hex Color Palette (legacy of original Hugo Apero)
+$spc-blue: #122140;
+$white: #FFFFFF;
+$spc-bg: #fffbf2;              // Warm cream site background
+$spc-bg-dark: #FAF0E3;         // Deeper cream for navbar, footer, callouts
+$spc-primary: #002642;         // Deep navy for headings
+$spc-primary-light: #2E4963;   // Slate navy for body text & buttons
+$spc-secondary: #94240D;       // Terracotta for links & accents
+$spc-secondary-light: #94480D; // Warm brown-orange for borders
+
+// 2. Map to Quarto / Bootstrap 5 Variables
+$body-bg: $spc-bg;
+$body-color: $spc-primary-light;
+$headings-color: $spc-primary;
+$link-color: $spc-secondary;
+$link-hover-color: $spc-secondary-light;
+
+// Navbar & Footer
+$navbar-bg: $spc-bg;
+$navbar-fg: $spc-secondary;
+$navbar-hl: $spc-primary;
+$footer-bg: $spc-bg-dark;
+$footer-fg: $spc-primary-light;
+
+// Buttons & Borders
+$btn-primary-bg: $spc-primary-light;
+$btn-primary-color: $white;
+$border-color: $spc-secondary-light;
+
+// Typography
+$font-family-sans-serif: "Vollkorn", Georgia, serif;
+$headings-font-family: "Petrona", Georgia, serif;
+$headings-font-weight: 600;
+
+
+/*-- scss:rules --*/
+
+// 3. Self-Hosted Fonts
+@font-face {
+  font-family: 'Petrona';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/petrona-v28-latin-regular.woff2') format('woff2'),
+       url('fonts/petrona-v28-latin-regular.woff') format('woff'),
+       url('fonts/petrona-v28-latin-regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Petrona';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/petrona-v28-latin-italic.woff2') format('woff2'),
+       url('fonts/petrona-v28-latin-italic.woff') format('woff'),
+       url('fonts/petrona-v28-latin-italic.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Vollkorn';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/vollkorn-latin-400-normal.woff2') format('woff2'),
+       url('fonts/vollkorn-latin-400-normal.woff') format('woff'),
+       url('fonts/vollkorn-latin-400-normal.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Vollkorn';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/vollkorn-latin-400-italic.woff2') format('woff2'),
+       url('fonts/vollkorn-latin-400-italic.woff') format('woff'),
+       url('fonts/vollkorn-latin-400-italic.ttf') format('truetype');
+}
+
+// 4. Hugo Apéro Styling Touches (All-caps navbar, blockquotes, code blocks)
+.navbar-nav .nav-link {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: $spc-secondary;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: $spc-primary;
+}
+
+blockquote {
+  border-left: 3px solid $spc-secondary-light;
+  background-color: $spc-bg-dark;
+  padding: 0.75rem 1.25rem;
+  color: $spc-primary-light;
+}
+
+div.sourceCode {
+  background-color: #fefefe;
+  border: 1px solid rgba($spc-secondary-light, 0.25);
+}
