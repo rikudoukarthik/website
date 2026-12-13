@@ -48,7 +48,12 @@ our_gsheet <- "https://docs.google.com/spreadsheets/d/1k0FHMT1oXLmtmmBdhgp3NXxKZ
 data_veh <- read_sheet(our_gsheet, 1) %>% 
   mutate(Date = as_date(Date)) %>% 
   magrittr::set_colnames(c("VEHICLE", "DATE", "FUEL.PRICE", "FUEL.QUANT", 
-                           "ODO", "DRIVER", "COMMENTS"))
+                           "ODO", "DRIVER", "COMMENTS")) |> 
+  # remove rental car
+  filter(VEHICLE != "Kia Carnival 2026") |> 
+  # convert miles to km
+  mutate(ODO = case_when(VEHICLE == "Forester" ~ ODO * 1.6,
+                         TRUE ~ ODO))
 
 unlogged <- read_sheet(our_gsheet, "Unlogged") %>% 
   magrittr::set_colnames(c("VEHICLE", "DATE", "DISTANCE", "COMMENTS")) %>% 
@@ -101,11 +106,17 @@ odo_stats <- data_veh %>%
 
 data_veh <- data_veh %>% 
   left_join(dates_first_last, by = "VEHICLE") %>% 
+  # add scaled "days of ownership"
+  mutate(DAY.OWNERSHIP = (DATE + days(1)) - DATE.FIRST,
+         DATE.DUMMY = as_date("2000-01-01") + DAY.OWNERSHIP) |> 
   left_join(odo_first_last, by = "VEHICLE") %>% 
   left_join(odo_stats, by = c("VEHICLE", "DATE", "ODO")) %>% 
   mutate(VEHICLE = factor(VEHICLE, 
-                          levels = c("Gixxer Rogue", "Micra", "Gixxer 0002")))
+                          levels = c("Gixxer Rogue", "Micra", "Gixxer 0002",
+                                     "Forester")))
 
+# colour palette for cars
+car_palette <- c("#FF0000", "#1F968BFF", "black", "white")
 
 
 # unlogged (inc. Italy scooter)
@@ -138,7 +149,7 @@ Much more recently, I have been fortunate enough to actually drive/ride a fair b
 {{< panelset class="overall" >}}
 
 
-{{< panel name="Grand summary" >}}
+{{< panel name="Summary" >}}
 
 ```{r, include=TRUE}
 
@@ -157,7 +168,7 @@ get_overall_stats() %>%
 {{< /panel >}}
 
 
-{{< panel name="Vehicle leaderboard" >}}
+{{< panel name="Leaderboard" >}}
 
 ```{r, include=TRUE}
 
@@ -186,19 +197,50 @@ map(unique(data_veh$VEHICLE),
 {{< /panel >}}
 
 
-{{< panel name="Graphical vehicle log" >}}
+{{< panel name="Graphical log" >}}
 
 ```{r, fig.cap="Graph showing the driving I logged in each vehicle over time. Each point is a fuelling event, when the date, odometer reading, fuel quantity and fuel amount would be logged. Note that Micra does not start from zero, due to the considerable unlogged driving I did in it prior to 2021.", dev.args=list(bg = "transparent"), include=TRUE, warning=FALSE}
 data_veh %>% 
   filter(DRIVER == "Self") %>% 
-  ggplot(aes(x = DATE, y = ODO.ME.CUM, colour = VEHICLE)) +
-  geom_line() +
-  geom_point() +
-  scale_color_manual(values = c("#FF0000", "#1F968BFF", "black"),
-                     name = "Vehicle") +
+  ggplot(aes(x = DATE, y = ODO.ME.CUM, fill = VEHICLE)) +
+  geom_line(aes(colour = VEHICLE)) +
+  geom_point(shape = 21, colour = "black") +
+  scale_fill_manual(values = car_palette, name = "Vehicle") +
+  scale_colour_manual(values = c(car_palette[-4], "black"), name = "Vehicle") +
   scale_x_date(date_breaks = "1 year",
                labels = ~ lubridate::year(.),
                name = "Time") + 
+  scale_y_continuous(breaks = seq(0, 50000, 5000),
+                     labels = ~ scales::label_comma()(.),
+                     name = "Distance I have driven (km)") +
+  theme_classic() +
+  theme(legend.position = "top",
+        panel.grid.major.y = element_line(colour = "darkgrey", linetype = "dotted"),
+        panel.background = element_blank(),
+        plot.background = element_blank(),
+        legend.background = element_blank(),
+        legend.box.background = element_blank())
+```
+
+{{< /panel >}}
+
+
+{{< panel name="Graphical log (scaled)" >}}
+
+```{r, fig.cap="Graph showing the driving I logged in each vehicle over the time I owned it. Each point is a fuelling event, when the date, odometer reading, fuel quantity and fuel amount would be logged. Note that Micra does not start from zero, due to the considerable unlogged driving I did in it prior to 2021.", dev.args=list(bg = "transparent"), include=TRUE, warning=FALSE}
+data_veh %>% 
+  filter(DRIVER == "Self") %>% 
+  ggplot(aes(x = DATE.DUMMY, y = ODO.ME.CUM)) +
+  geom_line(aes(colour = VEHICLE)) +
+  geom_point(aes(fill = VEHICLE), 
+             shape = 21, colour = "black") +
+  scale_fill_manual(values = car_palette, name = "Vehicle") +
+  scale_colour_manual(values = c(car_palette[-4], "black"), name = "Vehicle") +
+  scale_x_date(breaks = ~ seq(as_date("2000-01-01"), 
+                              max(.x, na.rm = TRUE), 
+                              by = "3 months"),
+               labels = ~ interval(as_date("2000-01-01"), .x) %/% months(1),
+               name = "Time owned (months)") + 
   scale_y_continuous(breaks = seq(0, 50000, 5000),
                      labels = ~ scales::label_comma()(.),
                      name = "Distance I have driven (km)") +

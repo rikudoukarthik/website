@@ -1,6 +1,6 @@
 ---
 title: "Vehicle register"
-date: "2025-07-06"
+date: "2026-12-13"
 draft: false
 subtitle: ""
 output: blogdown::html_page
@@ -23,7 +23,7 @@ I have loved cars from the time I can remember, whether it was our family cars i
 
 Much more recently, I have been fortunate enough to actually drive/ride a fair bit myself. And, following my dad's advice, I made it a habit to maintain a fuel log for our own vehicles. I decided it would be fun to collate these datasets and explore some basic yet fun summaries. 
 
-***Note:*** *Page last updated on 2025-07-06, at which time vehicle logs were last updated on 2025-07-07.*
+***Note:*** *Page last updated on 2026-12-13, at which time vehicle logs were last updated on 2026-12-07.*
 
 ## Overall stats {.tabset}
 
@@ -31,7 +31,7 @@ Much more recently, I have been fortunate enough to actually drive/ride a fair b
 {{< panelset class="overall" >}}
 
 
-{{< panel name="Grand summary" >}}
+{{< panel name="Summary" >}}
 
 <table>
 <caption><span id="tab:unnamed-chunk-1"></span>Table 1: (\#tab:unnamed-chunk-1)My overall driving stats, including exact figures from logged data and approximate figures of unlogged driving in both own and other vehicles.</caption>
@@ -46,9 +46,9 @@ Much more recently, I have been fortunate enough to actually drive/ride a fair b
 <tbody>
   <tr>
    <td style="text-align:left;min-width: 15em; font-weight: bold;"> Distance driven (km) </td>
-   <td style="text-align:left;min-width: 6em; "> 45,068 </td>
+   <td style="text-align:left;min-width: 6em; "> 50,168.8 </td>
    <td style="text-align:left;min-width: 6em; "> 15,000 </td>
-   <td style="text-align:left;min-width: 6em; "> 60,068 </td>
+   <td style="text-align:left;min-width: 6em; "> 65,168.8 </td>
   </tr>
 </tbody>
 </table>
@@ -56,7 +56,7 @@ Much more recently, I have been fortunate enough to actually drive/ride a fair b
 {{< /panel >}}
 
 
-{{< panel name="Vehicle leaderboard" >}}
+{{< panel name="Leaderboard" >}}
 
 <table>
 <caption><span id="tab:unnamed-chunk-2"></span>Table 3: (\#tab:unnamed-chunk-2)Leaderboard of own vehicles I have driven, based on total distance driven (km). Ranking priority is higher for logged distance than for total, owing to the uncertainty associated with approximation.</caption>
@@ -73,23 +73,30 @@ Much more recently, I have been fortunate enough to actually drive/ride a fair b
   <tr>
    <td style="text-align:right;font-style: italic;min-width: 6em; "> 1 </td>
    <td style="text-align:left;font-style: italic;min-width: 12em; "> Gixxer Rogue </td>
-   <td style="text-align:left;font-style: italic;min-width: 6em; "> 20,772 </td>
+   <td style="text-align:left;font-style: italic;min-width: 6em; "> 20,772.0 </td>
    <td style="text-align:left;font-style: italic;min-width: 6em; "> 0 </td>
-   <td style="text-align:left;font-style: italic;min-width: 6em; "> 20,772 </td>
+   <td style="text-align:left;font-style: italic;min-width: 6em; "> 20,772.0 </td>
   </tr>
   <tr>
    <td style="text-align:right;min-width: 6em; "> 2 </td>
    <td style="text-align:left;min-width: 12em; "> Micra </td>
-   <td style="text-align:left;min-width: 6em; "> 20,432 </td>
+   <td style="text-align:left;min-width: 6em; "> 20,432.0 </td>
    <td style="text-align:left;min-width: 6em; "> 10,000 </td>
-   <td style="text-align:left;min-width: 6em; "> 30,432 </td>
+   <td style="text-align:left;min-width: 6em; "> 30,432.0 </td>
   </tr>
   <tr>
    <td style="text-align:right;min-width: 6em; "> 3 </td>
-   <td style="text-align:left;min-width: 12em; "> Gixxer 0002 </td>
-   <td style="text-align:left;min-width: 6em; "> 3,864 </td>
+   <td style="text-align:left;min-width: 12em; "> Forester </td>
+   <td style="text-align:left;min-width: 6em; "> 5,100.8 </td>
    <td style="text-align:left;min-width: 6em; "> 0 </td>
-   <td style="text-align:left;min-width: 6em; "> 3,864 </td>
+   <td style="text-align:left;min-width: 6em; "> 5,100.8 </td>
+  </tr>
+  <tr>
+   <td style="text-align:right;min-width: 6em; "> 4 </td>
+   <td style="text-align:left;min-width: 12em; "> Gixxer 0002 </td>
+   <td style="text-align:left;min-width: 6em; "> 3,864.0 </td>
+   <td style="text-align:left;min-width: 6em; "> 0 </td>
+   <td style="text-align:left;min-width: 6em; "> 3,864.0 </td>
   </tr>
 </tbody>
 </table>
@@ -97,11 +104,21 @@ Much more recently, I have been fortunate enough to actually drive/ride a fair b
 {{< /panel >}}
 
 
-{{< panel name="Graphical vehicle log" >}}
+{{< panel name="Graphical log" >}}
 
 <div class="figure">
 <img src="{{< blogdown/postref >}}index_files/figure-html/unnamed-chunk-3-1.png" alt="Graph showing the driving I logged in each vehicle over time. Each point is a fuelling event, when the date, odometer reading, fuel quantity and fuel amount would be logged. Note that Micra does not start from zero, due to the considerable unlogged driving I did in it prior to 2021." width="672" />
 <p class="caption"><span id="fig:unnamed-chunk-3"></span>Figure 1: Graph showing the driving I logged in each vehicle over time. Each point is a fuelling event, when the date, odometer reading, fuel quantity and fuel amount would be logged. Note that Micra does not start from zero, due to the considerable unlogged driving I did in it prior to 2021.</p>
+</div>
+
+{{< /panel >}}
+
+
+{{< panel name="Graphical log (scaled)" >}}
+
+<div class="figure">
+<img src="{{< blogdown/postref >}}index_files/figure-html/unnamed-chunk-4-1.png" alt="Graph showing the driving I logged in each vehicle over the time I owned it. Each point is a fuelling event, when the date, odometer reading, fuel quantity and fuel amount would be logged. Note that Micra does not start from zero, due to the considerable unlogged driving I did in it prior to 2021." width="672" />
+<p class="caption"><span id="fig:unnamed-chunk-4"></span>Figure 2: Graph showing the driving I logged in each vehicle over the time I owned it. Each point is a fuelling event, when the date, odometer reading, fuel quantity and fuel amount would be logged. Note that Micra does not start from zero, due to the considerable unlogged driving I did in it prior to 2021.</p>
 </div>
 
 {{< /panel >}}
@@ -138,7 +155,7 @@ The family car that we first got in 2015. It is unfortunately an automatic (CVT)
 
 **Total distance driven**: 30,432 km
 
-**Last odometer reading**: 87,840 km
+**Last odometer reading**: 101,602 km
 
 ## Suzuki Gixxer 150 aka 0002 {#0002}
 
