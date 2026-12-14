@@ -74,7 +74,9 @@ about:
 
 listing:
   - id: recent-blog
-    contents: "blog/*/*md"
+    contents: 
+      - "blog/*/*md"
+      - "!blog/czech-birding/index.qmd" # ignore series landing page on blog listing
     sort: "date desc"
     type: grid
     grid-columns: 3

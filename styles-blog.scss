@@ -5,7 +5,76 @@ $body-color: #1f3347;
 $headings-color: #0b2545;
 $link-color: #8c2d19;
 
+$font-family-sans-serif: 'Libertinus Serif', Georgia, serif;
+$font-family-serif: 'Libertinus Serif', Georgia, serif;
+$headings-font-family: 'Libertinus Serif', Georgia, serif;
+
+
 /*-- scss:rules --*/
+
+@font-face {
+  font-family: 'Libertinus Serif';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/LibertinusSerif-Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Libertinus Serif';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/LibertinusSerif-Italic.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Libertinus Serif';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('fonts/LibertinusSerif-Bold.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Libertinus Serif';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('fonts/LibertinusSerif-BoldItalic.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Libertinus Serif';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('fonts/LibertinusSerif-SemiBold.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Libertinus Serif';
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url('fonts/LibertinusSerif-SemiBoldItalic.ttf') format('truetype');
+}
+
+/* Force Bootstrap 5 CSS custom properties + elements to use Libertinus Serif */
+:root,
+body {
+  --bs-body-font-family: 'Libertinus Serif', Georgia, serif;
+  --bs-font-sans-serif: 'Libertinus Serif', Georgia, serif;
+  font-family: 'Libertinus Serif', Georgia, serif;
+}
+
+h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6,
+#TOC, nav#TOC, .listing-date, .listing-reading-time {
+  font-family: 'Libertinus Serif', Georgia, serif;
+}
+
+
+/* Keep ONLY the top navbar in Inter */
+.navbar {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+
 // Any blog-specific CSS rules (e.g., wider figures, custom post headers)
 .quarto-title-meta {
   border-top: 1px solid rgba($link-color, 0.25);
@@ -13,13 +82,46 @@ $link-color: #8c2d19;
   padding: 0.75rem 0;
 }
 
+// always show category tabs in serif font (Inter)
+.quarto-listing-category,
+.quarto-listing-category-title,
+.quarto-listing-category .category,
+.quarto-category,
+.listing-category {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Slightly bump serif body size/line-height for comfortable long-form reading */
+main.content {
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
 /* Apply drop cap to the first paragraph of individual posts, excluding listing pages */
 main.content:not(:has(.quarto-listing)) > p:first-of-type::first-letter {
   float: left;
-  font-size: 3.5rem;
-  line-height: 0.8;
-  padding-top: 4px;
+  font-size: 4rem;
+  line-height: 1.0;
+  // padding-top: 4px;
   padding-right: 8px;
   padding-bottom: 3px;
   font-weight: bold;
+}
+
+// silcrow for section break instead of default line 
+main.content hr {
+  border: none;
+  text-align: center;
+  margin: 2.25rem 0;
+  overflow: visible;
+}
+
+main.content hr::after {
+  content: "\00A7";
+  display: inline-block;
+  font-family: 'Libertinus Serif', Georgia, serif;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: rgba($link-color, 0.75);
+  padding: 0 0.5rem;
 }
