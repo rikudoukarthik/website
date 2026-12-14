@@ -93,13 +93,37 @@ $headings-font-weight: 600;
 }
 
 blockquote {
-  border-left: 3px solid $spc-secondary-light;
+  border-left: 3px solid $spc-primary-light;
   background-color: $spc-bg-dark;
   padding: 0.75rem 1.25rem;
-  color: $spc-primary-light;
+  color: $spc-primary;
 }
 
 div.sourceCode {
   background-color: #fefefe;
   border: 1px solid rgba($spc-secondary-light, 0.25);
+}
+
+
+// sidebar in About to be different colour
+.quarto-about-trestles .about-entity {
+  background-color: $spc-bg-dark; // #FAF0E3 warm deeper cream
+  padding: 2rem 1.5rem;
+  border-radius: 0.75rem;
+  border-right: none !important;
+}
+// without accent colour
+.quarto-about-trestles .about-contents {
+  border-left: none !important;
+  border-right: none !important;
+}
+
+// Force full-width rows for the top two personal links (pronunciation + CV)
+.quarto-about-trestles .about-link[href="#pronounce"],
+.quarto-about-trestles .about-link[href*="CV_"] {
+  flex-basis: 50%;
+  width: fit-content;
+  margin-left: 20%;
+  margin-right: 20%;
+  justify-content: center;
 }

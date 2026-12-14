@@ -10,18 +10,21 @@ website:
   title: "Karthik Thrikkadeeri"
   description: "Personal website of Karthik Thrikkadeeri"
   site-url: "https://kartrick.com"
+  repo-url: "https://github.com/rikudoukarthik/website"
   favicon: "img/ai.png"
   image: "img/ai.png"
+  image-alt: "Social preview card: Japanese kanji 'ai' meaning 'love'"
   open-graph: true
   twitter-card:
     creator: "@TrickDEerie"
     image: "img/ai.png"
+  draft-mode: gone
 
   navbar:
     logo: "img/ai.png"
     logo-alt: "Karthik Thrikkadeeri"
     title: false
-    left:
+    right:
       - href: about.qmd
         text: About
       - href: blog/index.qmd
@@ -32,28 +35,37 @@ website:
         text: Slides
       - href: pubs/index.Rmd
         text: Publications
+        
+      - text: "{{< iconify simple-icons:googlescholar title='Google Scholar' label='Google Scholar' >}}" # title is mouseover
+        aria-label: Google Scholar profile # screenreader
+        href: "https://scholar.google.com/citations?user=rGqtkNgAAAAJ&hl=en"
+        target: _blank # open in new tab
+        rel: noopener noreferrer me
+        
+      - text: "{{< iconify octicon:mark-github-16 title='GitHub' label='GitHub' >}}"
+        aria-label: GitHub profile
+        href: "https://github.com/rikudoukarthik/"
+        target: _blank # open in new tab
+        rel: noopener noreferrer
+      
+      - text: '{{< iconify bi:binoculars-fill title="eBird" label="eBird" >}}'
+        href: "https://ebird.org/profile/ODQxNTky/world"
+        target: _blank
+        rel: noopener noreferrer me
+        aria-label: eBird profile
+
+
 
   page-footer:
-    left: "© 2026 Karthik Thrikkadeeri | Made with Quarto"
-    center:
-      - icon: mortarboard-fill # or use Academicons HTML below
-        aria-label: Google Scholar
-        href: "https://scholar.google.com/citations?user=rGqtkNgAAAAJ&hl=en"
-      - text: "{{< ai orcid >}}"
-        aria-label: ORCID
-        href: "https://orcid.org/0000-0003-2863-5879"
-      - icon: github
-        aria-label: GitHub
-        href: "https://github.com/rikudoukarthik/"
-      - text: "{{< ai stackoverflow >}}"
-        aria-label: Stack Overflow
-        href: "https://stackoverflow.com/users/13000254/karthik-thrikkadeeri"
-      - text: "{{< ai inaturalist >}}"
-        aria-label: iNaturalist
-        href: "https://www.inaturalist.org/people/337978"
-      - icon: twitter-x
-        aria-label: Twitter
-        href: "https://twitter.com/TrickDEerie"
+    left: |
+      Powered by [{{< iconify simple-icons:quarto aria-hidden="true" >}} Quarto](https://quarto.org){target="_blank" rel="noopener noreferrer"}
+    center: |
+      &copy; []{#current-year} Karthik Thrikkadeeri
+      &middot; 
+      [{{< iconify fa6-brands:creative-commons title="Creative Commons" label="Creative Commons" >}}
+      {{< iconify fa6-brands:creative-commons-by title="Attribution" label="Attribution" >}}
+      {{< iconify fa6-brands:creative-commons-nc title="NonCommercial" label="NonCommercial" >}}
+      {{< iconify fa6-brands:creative-commons-sa title="ShareAlike" label="ShareAlike" >}}](https://creativecommons.org/licenses/by-nc-sa/4.0/)
     right:
       - href: colophon.qmd
         text: About this site
@@ -78,6 +90,51 @@ format:
     highlight-style: gruvbox
     toc: true
     toc-depth: 2
+    
+    grid:
+      body-width: 800px      # Default is ~700px
+      sidebar-width: 200px
+      margin-width: 200px
+    
+    include-after-body:
+    # 1. update copyright year in footer
+    # 2. show ARIA label on mouseover (for "about links")
+    # 3. play/pause pronunciation audio HTML element
+      text: |
+        <script>
+          const el = document.getElementById("current-year");
+          if (el) el.textContent = new Date().getFullYear();
+        </script>
+        
+        <script>
+          document.querySelectorAll(".about-link[aria-label]").forEach(el => {
+            if (!el.getAttribute("title")) {
+              el.setAttribute("title", el.getAttribute("aria-label"));
+            }
+          });
+        </script>
+        
+        <script>
+          document.addEventListener("DOMContentLoaded", () => {
+            const pronounceLink = document.querySelector('a.about-link[href$="#pronounce"]');
+            const pronounceAudio = document.getElementById("pronounce");
+            if (pronounceLink && pronounceAudio) {
+              pronounceLink.setAttribute("href", "#pronounce");
+              pronounceLink.addEventListener("click", (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                if (pronounceAudio.paused) {
+                  pronounceAudio.currentTime = 0;
+                  pronounceAudio.play();
+                } else {
+                  pronounceAudio.pause();
+                }
+              });
+            }
+          });
+        </script>
+
+lightbox: auto
 
 execute:
   freeze: auto

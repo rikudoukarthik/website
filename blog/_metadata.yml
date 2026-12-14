@@ -1,2 +1,14 @@
 author: "Karthik Thrikkadeeri"
 title-block-banner: false
+format:
+  html:
+    theme:
+      - cosmo
+      - ../styles.scss
+      - ../styles-blog.scss
+    page-layout: article
+    grid:
+      body-width: 700px
+      sidebar-width: 250px
+    toc: true
+    toc-location: left

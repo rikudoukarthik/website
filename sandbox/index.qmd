@@ -5,10 +5,33 @@ description: |
 listing:
   contents: .
   sort: "date desc"
-  type: grid
-  grid-columns: 3
-  categories: true
-  fields: [image, title, subtitle, description, categories]
+  type: default
+  image-height: 300px
+  categories: false
+  fields: [image, title, description, categories]
 page-layout: full
-title-block-banner: false
+# center-align title and desc
+format:
+  html:
+    include-in-header:
+      text: |
+        <style>
+          #title-block-header .quarto-title-block,
+          #title-block-header .quarto-title,
+          #title-block-header .description {
+            text-align: center;
+          }
+          #title-block-header .description {
+            max-width: 750px;
+            margin-left: auto;
+            margin-right: auto;
+          }
+        </style>
+        
+        <style>
+          div.quarto-post .thumbnail img,
+          .quarto-grid-item img.thumbnail-image {
+            object-fit: contain !important;
+          }
+        </style>
 ---

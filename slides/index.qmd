@@ -7,7 +7,7 @@ listing:
   sort: "date desc"
   type: default
   image-align: right
-  categories: true
+  categories: false
   fields: [image, date, title, description, categories]
 page-layout: full
 title-block-banner: false

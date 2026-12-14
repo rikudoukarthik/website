@@ -1,0 +1,19 @@
+---
+title: Czech Birding
+# date: "2021-02-16"
+author: Karthik Thrikkadeeri
+description: Accounts of birding trips from my time in Czechia.
+listing:
+  contents: "*/*md"
+  sort: "date asc"
+  type: default
+  image-align: right
+  categories: true
+  fields: [image, date, title, description, categories, reading-time]
+  max-description-length: 500
+  
+categories:
+  - Birds & birding
+  - Journal
+  - Czechia
+---

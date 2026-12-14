@@ -1,0 +1,14 @@
+/*-- scss:defaults --*/
+// Override colors just for blog.qmd and blog/* posts
+$body-bg: #f7f4ee;
+$body-color: #1f3347;
+$headings-color: #0b2545;
+$link-color: #8c2d19;
+
+/*-- scss:rules --*/
+// Any blog-specific CSS rules (e.g., wider figures, custom post headers)
+.quarto-title-meta {
+  border-top: 1px solid rgba($link-color, 0.25);
+  border-bottom: 1px solid rgba($link-color, 0.25);
+  padding: 0.75rem 0;
+}
