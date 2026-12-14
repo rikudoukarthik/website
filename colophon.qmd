@@ -3,9 +3,9 @@ commentable: false
 date: "2022-08-04"
 draft: false
 editable: false
-header:
-  caption: ""
-  image: ""
+# header:
+#   caption: ""
+#   image: ""
 share: false
 title: "Made with 💛"
 ---

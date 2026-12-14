@@ -1,0 +1,81 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - "img/"
+    - "fonts/"
+    - "docs/"
+
+website:
+  title: "Karthik Thrikkadeeri"
+  description: "Personal website of Karthik Thrikkadeeri"
+  site-url: "https://kartrick.com"
+  favicon: "img/ai.png"
+  image: "img/ai.png"
+  open-graph: true
+  twitter-card:
+    creator: "@TrickDEerie"
+    image: "img/ai.png"
+
+  navbar:
+    logo: "img/ai.png"
+    left:
+      - href: about.qmd
+        text: About
+      - href: blog/index.qmd
+        text: Blog
+      - href: sandbox/index.qmd
+        text: Sandbox
+      - href: slides/index.qmd
+        text: Slides
+      - href: pubs/index.Rmd
+        text: Publications
+
+  page-footer:
+    left: "© 2026 Karthik Thrikkadeeri | Made with Quarto"
+    center:
+      - icon: mortarboard-fill # or use Academicons HTML below
+        aria-label: Google Scholar
+        href: "https://scholar.google.com/citations?user=rGqtkNgAAAAJ&hl=en"
+      - text: "{{< ai orcid >}}"
+        aria-label: ORCID
+        href: "https://orcid.org/0000-0003-2863-5879"
+      - icon: github
+        aria-label: GitHub
+        href: "https://github.com/rikudoukarthik/"
+      - text: "{{< ai stackoverflow >}}"
+        aria-label: Stack Overflow
+        href: "https://stackoverflow.com/users/13000254/karthik-thrikkadeeri"
+      - text: "{{< ai inaturalist >}}"
+        aria-label: iNaturalist
+        href: "https://www.inaturalist.org/people/337978"
+      - icon: twitter-x
+        aria-label: Twitter
+        href: "https://twitter.com/TrickDEerie"
+    right:
+      - href: colophon.qmd
+        text: About this site
+      - href: contact.qmd
+        text: Contact
+      - icon: rss
+        aria-label: RSS
+        href: blog.xml
+
+  comments:
+    utterances:
+      repo: "rikudoukarthik/website"
+      issue-term: "pathname"
+      theme: "boxy-light"
+      label: "comments :crystal_ball:"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+    highlight-style: gruvbox
+    toc: true
+    toc-depth: 2
+
+execute:
+  freeze: auto

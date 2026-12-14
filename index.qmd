@@ -1,0 +1,28 @@
+---
+title: "Karthik Thrikkadeeri"
+subtitle: "PhD Student @ Louisiana State University"
+image: img/DP_2022-08.jpg
+about:
+  template: jolla
+  image-shape: round
+  image-width: 15em
+  links:
+    - text: "{{< ai google-scholar >}} Google Scholar"
+      href: https://scholar.google.com/citations?user=rGqtkNgAAAAJ&hl=en
+    - text: "{{< ai orcid >}} ORCID"
+      href: https://orcid.org/0000-0003-2863-5879
+    - icon: github
+      text: GitHub
+      href: https://github.com/rikudoukarthik/
+    - text: "{{< ai stackoverflow >}} Stack Overflow"
+      href: https://stackoverflow.com/users/13000254/karthik-thrikkadeeri
+    - text: "{{< ai inaturalist >}} iNaturalist"
+      href: https://www.inaturalist.org/people/337978
+    - icon: twitter-x
+      text: Twitter
+      href: https://twitter.com/TrickDEerie
+---
+
+I am a researcher interested in birds and other organisms and their relationship with the environment and landscape. Beyond profession, birdwatching occupies a prominent role in my life and is much more than a hobby. I am also passionate about writing, especially poetry. I am currently in the process of structuring a framework for my life comprising these central interests of mine.
+
+[About me →](about.qmd)
