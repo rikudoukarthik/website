@@ -1,19 +1,14 @@
 ---
 date: "2023-08-18"
 draft: false
-excerpt: I awakened my advanced Kenbunshoku Haki in the heat of a trying battle. I can now plan futures and walk out my desires across them.
+description: I awakened my advanced Kenbunshoku Haki in the heat of a trying battle. I can now plan futures and walk out my desires across them.
 layout: single
 title: Walking the future with advanced Kenbunshoku Haki
 slug: kenbunshoku-haki
-subtitle: 
 categories:
-- Notebooks
+- Journal
 - R Glory
-tags:
-- growth
-- R
 - One Piece
-- haki
 ---
 
 #### SPOILER WARNING!

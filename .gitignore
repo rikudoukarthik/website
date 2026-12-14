@@ -18,3 +18,5 @@ MyEBirdData.csv
 
 /.quarto/
 .positai
+
+**/*.quarto_ipynb

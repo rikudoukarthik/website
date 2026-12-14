@@ -1,29 +1,13 @@
 ---
 date: "2021-01-08"
 draft: false
-excerpt: 
 layout: single
 title: Darkness
 slug: darkness
-subtitle: 
 categories:
-- Notebooks
-tags:
-- bangalore
-- bleak
-- bus
-- coimbatore
-- darkness
-- friend
-- ksrtc
-- nh47
-- night
-- palakkad
-- present
-- sanctuary
-- semi-sleeper
-- tall
-- travel
+- Journal
+- Vehicles
+- Travel
 ---
 
 *Posting now this draft which I had left slightly incomplete in 2019. I have retained most of the original essence of the note, only making a few edits and filling in a couple of lines.*

@@ -2,7 +2,7 @@
 date: "2017-12-26"
 draft: false
 title: "Karnataka National Park Blitz"
-excerpt: A 3-day winter blitz (23--25 December 2017) on our two Gixxers through the five national parks in Karnataka
+description: A 3-day winter blitz (23--25 December 2017) on our two Gixxers through the five national parks in Karnataka
 layout: single
 slug: karnataka-np-blitz
 categories: 

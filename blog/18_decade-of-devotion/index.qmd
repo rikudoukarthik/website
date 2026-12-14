@@ -2,7 +2,7 @@
 date: "2026-06-28"
 draft: false
 title: "Decade of devotion"
-excerpt: A Janusian pocketbook, dedicated to that little kid
+description: A Janusian pocketbook, dedicated to that little kid
 layout: single
 slug: decade-of-devotion
 categories: 

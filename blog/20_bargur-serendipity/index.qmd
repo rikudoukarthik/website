@@ -2,7 +2,7 @@
 date: "2018-02-04"
 draft: false
 title: "Serendipity in Barguru"
-excerpt: I rode home from Bangalore and back in February 2018, for a family function. And encountered serendipity.
+description: I rode home from Bangalore and back in February 2018, for a family function. And encountered serendipity.
 layout: single
 slug: bargur-serendipity
 categories: 

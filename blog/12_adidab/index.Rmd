@@ -1,17 +1,13 @@
 ---
 date: "2024-03-05"
 draft: false
-excerpt: In keeping with my aim of getting back to unserious and light-hearted blogging, I detail a recent intriguing dream.
+description: In keeping with my aim of getting back to unserious and light-hearted blogging, I detail a recent intriguing dream.
 layout: single
 title: adidab
 slug: adidab
-subtitle: 
 categories:
-- Notebooks
-tags:
-- birds
-- birding
-- dreams
+- Journal
+- Birds & birding
 ---
 
 Today, I had a dream that straddles the line between nerdiness and providence, both of the birdy kind. Dreams about birds or birding are an everyday occurrence for a birder, but I found this one interesting enough to actually write about it.

@@ -1,29 +1,12 @@
 ---
 date: "2020-03-27"
 draft: false
-excerpt: 
 layout: single
 title: Under the auspices of birds
 slug: under-the-auspices-of-birds
-subtitle: 
 categories:
 - Words
-tags:
-- auspice
-- birds
-- buzzard
-- classical rome
-- divination
-- east african rift
-- land cruiser
-- latin
-- majesty
-- mighty
-- omens
-- raptors
-- safari
-- signs
-- under the auspices
+- Birds & birding
 ---
 
 There is no bigger backing for the claim that birds are Mighty and Majestic (yes, capital M&Ms), than the fact that us humans, to this day, call upon them prior to any major undertaking. “Eh?” you ask? Allow me to elaborate.

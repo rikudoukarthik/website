@@ -28,13 +28,9 @@ cascade:
     text_contents_label: On this page
     text_series_label: In this series
   categories:
-  - Birding
-  - Notebooks
-  tags:
-  - birding
-  - czech republic
-  - ebird
-  
+  - Birds & birding
+  - Journal
+  - Czechia
 ---
 
 ** No content below YAML for the series _index. This file is a leaf bundle, and provides settings for the listing page layout and sidebar content.**

@@ -1,7 +1,7 @@
 ---
 date: "2026-06-21"
 draft: false
-excerpt: In this letter I try to press sense out of a specific set of jumbled thoughts and emotions, with many others being left out. Healthy corporate prioritization! The FIFA World Cup is underway and I wound up going some ways down memory lane. Also, a lesson in intentionality in the form of a powerful album of meaning by another 27-year-old, whose trains of thought often look and sound similar to my own.
+description: In this letter I try to press sense out of a specific set of jumbled thoughts and emotions, with many others being left out. Healthy corporate prioritization! The FIFA World Cup is underway and I wound up going some ways down memory lane. Also, a lesson in intentionality in the form of a powerful album of meaning by another 27-year-old, whose trains of thought often look and sound similar to my own.
 layout: single
 title: "Summer of '26"
 slug: summer-26

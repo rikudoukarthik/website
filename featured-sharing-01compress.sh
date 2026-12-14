@@ -15,7 +15,7 @@ else
 fi
 
 
-BLOG_DIR="content/blog"
+BLOG_DIR="blog"
 # Maximum allowed size for a sharing image in Kilobytes
 SIZE_THRESHOLD_KB=500
 # Convert threshold to bytes for precise mathematical comparison

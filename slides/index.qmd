@@ -3,7 +3,7 @@ title: "Slide decks"
 description: |
   Curated list of slide decks I've created for conferences, talks, or just for sharing resources/ideas. I prefer to make slide decks using Quarto and previously RMarkdown (using [`xaringan`](https://github.com/yihui/xaringan)), over PowerPoint and its kin. Here, I share the slides along with their source code, videos, and other linkable resources.
 listing:
-  contents: slides
+  contents: .
   sort: "date desc"
   type: default
   image-align: right

@@ -4,7 +4,7 @@ date: "`r format(Sys.Date(), format = '%Y-%m-%d')`"
 draft: false
 subtitle: ""
 output: blogdown::html_page
-excerpt: An attempt to transfer my childhood obsession with sport statistics into the one sport I engage in nowadays.
+description: An attempt to transfer my childhood obsession with sport statistics into the one sport I engage in nowadays.
 editor_options: 
   chunk_output_type: console
 ---
@@ -19,7 +19,7 @@ library(skimmr)
 
 knitr::opts_chunk$set(echo = FALSE, include=FALSE, warnings = FALSE, messages = FALSE)
 
-cur_dir <- "content/sandbox/eBird/"
+cur_dir <- "sandbox/eBird/"
 
 # eBird data
 csv_name <- "MyEBirdData.csv"

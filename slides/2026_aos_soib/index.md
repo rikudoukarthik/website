@@ -11,16 +11,13 @@ event: AOS 2026
 event_url: 
 location: Amherst, Massachusetts, USA
 abstract: ""
-summary: "Oral Presentation in the Public Engagement & Citizen Science session of AOS 2026, where I discuss the State of India's Birds 2023 effort"
+description: "Oral Presentation in the Public Engagement & Citizen Science session of AOS 2026, where I discuss the State of India's Birds 2023 effort"
 date: "2026-07-03T10:00:00Z"
 date_end: "2026-07-07T20:00:00Z"
 all_day: true
 
 
 categories:
-  - Talk
-tags:
-  - Quarto
 featured: true
 layout: single
 links:

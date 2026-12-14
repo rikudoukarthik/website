@@ -1,28 +1,14 @@
 ---
 date: "2020-03-08"
 draft: false
-excerpt: 
 layout: single
 title: On the road
 slug: on-the-road
-subtitle: 
 categories:
+- Journal
 - The Road
-tags:
-- at home
-- beauty
-- carefree
-- dichotomy of control
-- emotions
-- helmet-clad
-- in tune
-- motorbike
-- on the road
-- road trip
-- romanticism
-- tales
-- travel
-- wanderlust
+- Vehicles
+- Travel
 ---
 
 I am at home on the road, helmet-clad.

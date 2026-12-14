@@ -19,6 +19,8 @@ website:
 
   navbar:
     logo: "img/ai.png"
+    logo-alt: "Karthik Thrikkadeeri"
+    title: false
     left:
       - href: about.qmd
         text: About

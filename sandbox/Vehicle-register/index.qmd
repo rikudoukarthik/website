@@ -4,7 +4,7 @@ date: "`r lubridate::today()`"
 draft: false
 subtitle: ""
 output: blogdown::html_page
-excerpt: "I love the road, and I love vehicles. A page of fun summaries about different vehicles I've personally owned or been closely associated with. (Featured image is Bing's rendition of my dream car, a 1990s Toyota Hilux.)"
+description: "I love the road, and I love vehicles. A page of fun summaries about different vehicles I've personally owned or been closely associated with. (Featured image is Bing's rendition of my dream car, a 1990s Toyota Hilux.)"
 editor_options: 
   chunk_output_type: console
 ---
@@ -19,9 +19,9 @@ library(kableExtra)
 library(googlesheets4) # for G Sheets
 library(googledrive) # for G Sheets
 
-i_am("content/sandbox/Vehicle-register/index.Rmd")
+i_am("sandbox/Vehicle-register/index.qmd")
 
-cur_path <- "content/sandbox/Vehicle-register/"
+cur_path <- "sandbox/Vehicle-register/"
 
 # source(glue("{cur_path}functions.R"))
 source("functions.R")
@@ -145,11 +145,9 @@ Much more recently, I have been fortunate enough to actually drive/ride a fair b
 
 ## Overall stats {.tabset}
 
+::: {.panel-tabset .overall}
 
-{{< panelset class="overall" >}}
-
-
-{{< panel name="Summary" >}}
+### Summary
 
 ```{r, include=TRUE}
 
@@ -164,11 +162,8 @@ get_overall_stats() %>%
   column_spec(2:4, width_min = "6em")
 
 ```
-  
-{{< /panel >}}
 
-
-{{< panel name="Leaderboard" >}}
+### Leaderboard
 
 ```{r, include=TRUE}
 
@@ -193,11 +188,8 @@ map(unique(data_veh$VEHICLE),
   column_spec(c(1, 3:5), width_min = "6em")
 
 ```
-  
-{{< /panel >}}
 
-
-{{< panel name="Graphical log" >}}
+### Graphical log
 
 ```{r, fig.cap="Graph showing the driving I logged in each vehicle over time. Each point is a fuelling event, when the date, odometer reading, fuel quantity and fuel amount would be logged. Note that Micra does not start from zero, due to the considerable unlogged driving I did in it prior to 2021.", dev.args=list(bg = "transparent"), include=TRUE, warning=FALSE}
 data_veh %>% 
@@ -222,10 +214,7 @@ data_veh %>%
         legend.box.background = element_blank())
 ```
 
-{{< /panel >}}
-
-
-{{< panel name="Graphical log (scaled)" >}}
+### Graphical log (scaled)
 
 ```{r, fig.cap="Graph showing the driving I logged in each vehicle over the time I owned it. Each point is a fuelling event, when the date, odometer reading, fuel quantity and fuel amount would be logged. Note that Micra does not start from zero, due to the considerable unlogged driving I did in it prior to 2021.", dev.args=list(bg = "transparent"), include=TRUE, warning=FALSE}
 data_veh %>% 
@@ -252,12 +241,8 @@ data_veh %>%
         legend.background = element_blank(),
         legend.box.background = element_blank())
 ```
-
-{{< /panel >}}
-
-
-{{< /panelset >}}
-
+  
+:::
 
 ## Suzuki Gixxer 150 aka Rogue {#rogue}
 

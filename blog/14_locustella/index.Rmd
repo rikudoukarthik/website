@@ -1,23 +1,13 @@
 ---
 date: "2024-10-02"
 draft: false
-excerpt: An update in my love story with *Locustella* warblers!
+description: An update in my love story with *Locustella* warblers!
 layout: single
 title: Birding and the element of surprise
 slug: locustella-love-update
-subtitle: 
 categories:
 - Papers
-- Birding
-tags:
-- birds
-- birding
-- bush warbler
-- grasshopper
-- discovery
-- Locustella
-- open access
-- Indian BIRDS
+- Birds & birding
 ---
 
 Having started birding in India, it was Europe that made me [fall in love with warblers](https://kartrick.com/blog/turn-of-year/#birding-in-2020). Among them, those of the genus *Locustella* particularly took my heart, due to their mesmerising songs that so perfectly emulated orthopterans. There were three species I ran into during my time in Europe, all with surprisingly distinct songs.

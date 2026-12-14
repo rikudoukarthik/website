@@ -2,7 +2,7 @@
 title: "Blog"
 subtitle: "The Page of Six Paths"
 listing:
-  contents: blog
+  contents: .
   sort: "date desc"
   type: default
   image-align: left

@@ -1,23 +1,13 @@
 ---
 date: "2020-08-10"
 draft: false
-excerpt: 
 layout: single
 title: A Lidl signboard
 slug: a-lidl-signboard
-subtitle: 
 categories:
-- Notebooks
+- Journal
 - Numbers
-tags:
-- budweis
-- ceske budejovice
-- flat earth
-- lidl
-- logo
-- marketing
-- signboard
-- supermarket
+- Czechia
 ---
 
 The other day, I was sitting at my desk as usual and occasionally looking out from my seventh-storey window onto the midday cityscape, when something suddenly caught my eye.

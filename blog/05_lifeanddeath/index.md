@@ -1,29 +1,12 @@
 ---
 date: "2020-05-03"
 draft: false
-excerpt: 
 layout: single
 title: Of life and death
 slug: of-life-and-death
-subtitle: 
 categories:
-- Notebooks
-tags:
-- age
-- beta
-- death
-- disappointment
-- dreams
-- eratosthenes
-- fate
-- fire
-- life
-- old age
-- passion
-- philosophy
-- thinking
-- time
-- Will of D.
+- Journal
+- One Piece
 ---
 
 Of late, when I haven’t been wasting my time on worthless pursuits like YouTube binges, I have been getting in a decent amount of thinking. One of the trains of thought I find myself arriving at repeatedly is perhaps the one thing I fear more than death---

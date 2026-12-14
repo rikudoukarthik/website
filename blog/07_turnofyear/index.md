@@ -1,29 +1,16 @@
 ---
 date: "2021-01-05"
 draft: false
-excerpt: 
 title: At the turn of the year…
 slug: turn-of-year
-subtitle: 
 layout: single-sidebar
 categories:
-- Notebooks
-tags:
-- big day
-- birding
-- birds
-- bohemia
-- czech
-- ecology
-- fortuities
-- growth
-- master's
-- mindless
-- pectoral sandpiper
-- thesis
-- time
-- trial
-- writing
+- Journal
+- Birds & birding
+- Czechia
+- Fortuities
+- One Piece
+- Travel
 ---
 
 So. 2020 was a curious year. For me personally, it was a trial in many ways. An opportunity for deep learning and growth. Well, I suppose any year is, but 2020 was particularly so. And no, it is not due only to the pandemic. Even the content and style of this blog is going to change, so I thought it worthwhile to write up this post. It was a long (but short!) year and this is a long post, and since I am aware that not all of my vast readership might be interested in all the same things, I have graciously provided you the liberty of jumping ahead using the section headings in the sidebar.

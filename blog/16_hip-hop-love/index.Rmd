@@ -1,18 +1,13 @@
 ---
 date: "2025-02-15"
 draft: false
-excerpt: A meditation on what hip-hop means to me, at a time when both I and the world need it more than ever.
 layout: single
 title: Hip-hop, I love you
+description: A meditation on what hip-hop means to me, at a time when both I and the world need it more than ever.
 slug: hip-hop-love
 categories: 
-- Notebooks
+- Journal
 - Words
-tags:
-- hip-hop
-- rap
-- music
-- words
 ---
 
 > He said, "I write what I see  

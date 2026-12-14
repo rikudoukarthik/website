@@ -5,26 +5,10 @@ excerpt:
 layout: single
 title: 3.35 to Budějce
 slug: 335-to-budejce
-subtitle: 
 categories:
-- Notebooks
-tags:
-- beauty in everyday life
-- budejce
-- ceske budejovice
-- couple
-- diary
-- journal
-- life
-- love
-- nature
-- romance
-- thoughts
-- train
-- train station
-- travel
-- village
-- young love
+- Journal
+- Czechia
+- Travel
 ---
 
 Ending an exhausting yet fulfilling adventure, I board the 3.35 back to České Budějovice. On this return leg of my journey, all the cabins in 2nd class seem to be occupied by at least one weary privacy-seeker. The travellers turn away my optimism all the way to the end of the carriage, and I take a seat in the last cabin containing, unsurprisingly, an occupant in one of the window seats.

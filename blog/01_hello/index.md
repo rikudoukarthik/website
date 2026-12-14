@@ -5,29 +5,12 @@ excerpt: Hello! What am I and why do I have this blog?
 layout: single
 title: Hello!
 slug: hello
-subtitle: 
 categories:
-- Notebooks
-tags:
-- beginning
-- blog
-- czech republic
-- discovery
-- ecology
-- fresh
-- kid
-- lost
-- masters
-- minimalism
-- new beginning
-- past self
-- personal development
-- personal growth
-- start
-- student
-- travel
-- wildlife
-- younger self
+- Journal
+- Czechia
+- Lost
+- Travel
+- Wildlife
 ---
 
 My name is Karthik Thrikkadeeri. I am 20 years old, and India is what I call “home”. However, I am currently studying Master of Science in Ecology, in the Czech Republic. Some of my interests include wildlife/ecology, reading, travelling, minimalism, a bit of philosophy, personal growth, aaand… writing.
