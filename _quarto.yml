@@ -79,7 +79,7 @@ website:
     utterances:
       repo: "rikudoukarthik/website"
       issue-term: "pathname"
-      theme: "boxy-light"
+      theme: "preferred-color-scheme"
       label: "comments :crystal_ball:"
 
 format:
@@ -89,7 +89,7 @@ format:
       - styles.scss
     highlight-style: gruvbox
     toc: true
-    toc-depth: 2
+    toc-depth: 4
     
     grid:
       body-width: 800px      # Default is ~700px

@@ -79,8 +79,8 @@ listing:
       - "!blog/czech-birding/index.qmd" # ignore series landing page on blog listing
     sort: "date desc"
     type: grid
-    grid-columns: 3
-    max-items: 3
+    grid-columns: 2
+    max-items: 2
     fields: [image, date, title, description]
   - id: recent-sandbox
     contents: "sandbox/*/*md"
@@ -96,6 +96,11 @@ listing:
     grid-columns: 2
     max-items: 2
     fields: [image, date, title]
+
+format:
+  html:
+    grid:
+      body-width: 900px # Default is ~700px
 ---
 
 ```{=html}

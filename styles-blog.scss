@@ -1,16 +1,12 @@
 /*-- scss:defaults --*/
-// Override colors just for blog.qmd and blog/* posts
-$body-bg: #f7f4ee;
-$body-color: #1f3347;
-$headings-color: #0b2545;
-$link-color: #8c2d19;
-
 $font-family-sans-serif: 'Libertinus Serif', Georgia, serif;
 $font-family-serif: 'Libertinus Serif', Georgia, serif;
 $headings-font-family: 'Libertinus Serif', Georgia, serif;
 
 
 /*-- scss:rules --*/
+
+// Any blog-specific CSS rules (e.g., wider figures, custom post headers)
 
 @font-face {
   font-family: 'Libertinus Serif';
@@ -75,12 +71,12 @@ h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6,
 }
 
 
-// Any blog-specific CSS rules (e.g., wider figures, custom post headers)
-.quarto-title-meta {
-  border-top: 1px solid rgba($link-color, 0.25);
-  border-bottom: 1px solid rgba($link-color, 0.25);
-  padding: 0.75rem 0;
-}
+// ?
+// .quarto-title-meta {
+//   border-top: 1px solid rgba($link-color, 0.25);
+//   border-bottom: 1px solid rgba($link-color, 0.25);
+//   padding: 0.75rem 0;
+// }
 
 // always show category tabs in serif font (Inter)
 .quarto-listing-category,
@@ -122,6 +118,6 @@ main.content hr::after {
   font-family: 'Libertinus Serif', Georgia, serif;
   font-size: 1.25rem;
   line-height: 1;
-  color: rgba($link-color, 0.75);
+  color: $spc-accent;
   padding: 0 0.5rem;
 }
