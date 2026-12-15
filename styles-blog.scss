@@ -121,3 +121,9 @@ main.content hr::after {
   color: $spc-accent;
   padding: 0 0.5rem;
 }
+
+// remove bottom border line for headers
+main.content h2, main.content .h2 {
+  border-bottom: none;
+  padding-bottom: 0;
+}
