@@ -13,42 +13,42 @@ $headings-font-family: 'Libertinus Serif', Georgia, serif;
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url('fonts/LibertinusSerif-Regular.ttf') format('truetype');
+  src: url('/fonts/LibertinusSerif-Regular.ttf') format('truetype');
 }
 @font-face {
   font-family: 'Libertinus Serif';
   font-style: italic;
   font-weight: 400;
   font-display: swap;
-  src: url('fonts/LibertinusSerif-Italic.ttf') format('truetype');
+  src: url('/fonts/LibertinusSerif-Italic.ttf') format('truetype');
 }
 @font-face {
   font-family: 'Libertinus Serif';
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url('fonts/LibertinusSerif-Bold.ttf') format('truetype');
+  src: url('/fonts/LibertinusSerif-Bold.ttf') format('truetype');
 }
 @font-face {
   font-family: 'Libertinus Serif';
   font-style: italic;
   font-weight: 700;
   font-display: swap;
-  src: url('fonts/LibertinusSerif-BoldItalic.ttf') format('truetype');
+  src: url('/fonts/LibertinusSerif-BoldItalic.ttf') format('truetype');
 }
 @font-face {
   font-family: 'Libertinus Serif';
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url('fonts/LibertinusSerif-SemiBold.ttf') format('truetype');
+  src: url('/fonts/LibertinusSerif-SemiBold.ttf') format('truetype');
 }
 @font-face {
   font-family: 'Libertinus Serif';
   font-style: italic;
   font-weight: 600;
   font-display: swap;
-  src: url('fonts/LibertinusSerif-SemiBoldItalic.ttf') format('truetype');
+  src: url('/fonts/LibertinusSerif-SemiBoldItalic.ttf') format('truetype');
 }
 
 /* Force Bootstrap 5 CSS custom properties + elements to use Libertinus Serif */
@@ -65,18 +65,11 @@ h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6,
 }
 
 
-/* Keep ONLY the top navbar in Inter */
+/* Keep the top navbar in Inter */
 .navbar {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
-
-// ?
-// .quarto-title-meta {
-//   border-top: 1px solid rgba($link-color, 0.25);
-//   border-bottom: 1px solid rgba($link-color, 0.25);
-//   padding: 0.75rem 0;
-// }
 
 // always show category tabs in serif font (Inter)
 .quarto-listing-category,
@@ -89,6 +82,12 @@ h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6,
 
 /* Slightly bump serif body size/line-height for comfortable long-form reading */
 main.content {
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+.quarto-title-banner .description, .quarto-title-banner .subtitle,
+.quarto-title-block .description, .quarto-title-block .subtitle,
+.quarto-title-banner p, .quarto-title-block p:not(.quarto-category) {
   font-size: 1.125rem;
   line-height: 1.5;
 }

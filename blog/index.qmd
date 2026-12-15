@@ -30,18 +30,5 @@ format:
       body-width: 700px
     toc: true
     toc-location: left
-    # center-aligned
-    text: |
-        <style>
-          #title-block-header .quarto-title-block,
-          #title-block-header .quarto-title,
-          #title-block-header .description {
-            text-align: center;
-          }
-          #title-block-header .description {
-            max-width: 750px;
-            margin-left: auto;
-            margin-right: auto;
-          }
-        </style>
+    
 ---

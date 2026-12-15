@@ -10,6 +10,7 @@ listing:
   categories: false
   fields: [image, title, description, categories]
 page-layout: full
+title-block-banner: true
 # center-align title and desc
 format:
   html:
