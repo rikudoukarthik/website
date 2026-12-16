@@ -6,6 +6,7 @@ project:
     - "fonts/"
     - "docs/"
 
+date-format: "D MMM YYYY"
 website:
   title: "Karthik Thrikkadeeri"
   description: "Personal website of Karthik Thrikkadeeri"
