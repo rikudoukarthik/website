@@ -1,10 +1,8 @@
 ---
-date: "2026-06-28"
-draft: false
 title: "Decade of devotion"
+date: "2026-06-28"
 description: A Janusian pocketbook, dedicated to that little kid
-layout: single
-slug: decade-of-devotion
+image: Evolution01_Christ_featured.png
 categories: 
 - Journal
 - Lost

@@ -1,14 +1,10 @@
 ---
-date: "2023-03-26"
-draft: false
-description: I return after yet another hiatus.
-layout: single
 title: Hello again!
-slug: hello-again-2023
+date: "2023-03-26"
+description: I return after yet another hiatus.
 categories:
 - Journal
 - R Glory
-- One Piece
 ---
 
 Hello [again](https://kartrick.com/blog/hello/)!

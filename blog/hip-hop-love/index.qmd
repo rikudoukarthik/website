@@ -1,10 +1,7 @@
 ---
-date: "2025-02-15"
-draft: false
-layout: single
 title: Hip-hop, I love you
+date: "2025-02-15"
 description: A meditation on what hip-hop means to me, at a time when both I and the world need it more than ever.
-slug: hip-hop-love
 categories: 
 - Journal
 - Words

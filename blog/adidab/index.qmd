@@ -1,10 +1,7 @@
 ---
-date: "2024-03-05"
-draft: false
-description: In keeping with my aim of getting back to unserious and light-hearted blogging, I detail a recent intriguing dream.
-layout: single
 title: adidab
-slug: adidab
+date: "2024-03-05"
+description: In keeping with my aim of getting back to unserious and light-hearted blogging, I detail a recent intriguing dream.
 categories:
 - Journal
 - Birds & birding
@@ -12,12 +9,7 @@ categories:
 
 Today, I had a dream that straddles the line between nerdiness and providence, both of the birdy kind. Dreams about birds or birding are an everyday occurrence for a birder, but I found this one interesting enough to actually write about it.
 
-<div style="text-align: center;">
-<figure>
-    <img src="featured_adidab.png" alt="Adidas Originals logo morphing into a bird of prey." width="300" align="middle">
-    <figcaption>All Day I Dream About Birds. Source: Bing Image Creator "replace three stripes in adidas logo with something that looks like a bird".</figcaption>
-</figure>
-</div>
+![All Day I Dream About Birds. Source: Bing Image Creator "replace three stripes in adidas logo with something that looks like a bird".](featured_adidab.png){fig-alt="Adidas Originals logo morphing into a bird of prey."}
 
 In a weird amalgamation of multiple recent events, I started out birding in some large campus in Odisha, with Ashwin, Ian Davies and a couple other foggy silhouettes. I do not recall whether it was morning or evening, but we enjoyed some decent birding in multiple patches of the campus, until towards the end we hit a forest edge that seemed to host a small stream. Here, a spectacular show suddenly started, including a mixed flock! Crazy numbers of Oriental Pied-Hornbill, a Himalayan Shrike-Babbler (which according to Ashwin was a regular winter visitor to dream-Odisha), and eventually a large-ish female-type sunbird that flew over us and into the trees. The sunbird started to make calls that to me immediately recalled the calls of Large-billed Leaf Warbler, due to the combination of an initial lower-pitched note followed by a higher-pitched note (the quality of the notes of course being sunbird-like, and not metallic like LBLW). We all waited a few seconds in silence until Ian suggested Olive-backed Sunbird, which instantly made sense to us. All this culminated in a huge rush of adrenaline in my real-world body, shoving me awake in a slightly groggy state.
 

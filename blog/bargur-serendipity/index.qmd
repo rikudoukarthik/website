@@ -1,9 +1,9 @@
 ---
-date: "2018-02-04"
 title: "Serendipity in Barguru"
+date: "2018-02-04"
 description: I rode home from Bangalore and back in February 2018, for a family function. And encountered serendipity.
 categories: 
-- Notebooks
+- Journal
 - The Road
 - Travel
 ---
