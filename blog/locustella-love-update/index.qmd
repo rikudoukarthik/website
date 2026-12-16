@@ -34,21 +34,11 @@ We were unable to find a perfect match for the song the entire day. The next mor
 
 While this was an absolute shock to all of us, we were left with more questions. Most pressingly, why did we find this species so far away from its previous easternmost record? And why was it still here so late in the season, when its supposed breeding range which starts only from west-central Nepal was so far away?
 
-<div style="text-align: center;">
-<figure>
-    <img src="whbw_old_map.png" align="middle">
-    <figcaption>Previous distribution map of West Himalayan Bush Warbler. <a href="https://birdsoftheworld.org/bow/species/spobuw2/cur/introduction">Lynx Edicions/BirdLife International</a>.</figcaption>
-</figure>
-</div>
+![Previous distribution map of West Himalayan Bush Warbler. [Lynx Edicions/BirdLife International](https://birdsoftheworld.org/bow/species/spobuw2/cur/introduction)](whbw_old_map.png)
 
 Over the course of the next two years, knowledge about this species grew rapidly. Various individuals and groups of birders all across the northern parts of the subcontinent (whose full list you can find in the paper) independently stumbled upon individual pieces of the jigsaw puzzle. This species, once thought to be a western Himalaya endemic (see map above), brought itself into clear view as a widespread winter resident of a majority of the floodplain grasslands of northern and northeastern India and Bangladesh! See the map below; the West Bengal records currently serve as a midpoint anchor for the full wintering range of the species, with the gaps to its northwest and northeast being presumably due to insufficient exploration.
 
-<div style="text-align: center;">
-<figure>
-    <img src="old-uncompressed-banner.jpeg" align="middle">
-    <figcaption>Current known distribution of West Himalayan Bush Warbler. Map by Chintan Sheth, Ashwin Viswanathan and Karthik Thrikkadeeri.</figcaption>
-</figure>
-</div>
+![Current known distribution of West Himalayan Bush Warbler. Map by Chintan Sheth, Ashwin Viswanathan and Karthik Thrikkadeeri.](old-uncompressed-banner.jpeg)
 
 As for the first question, it became clear that a combination of low birding in some regions and challenging identification during winter when they rarely sing (contact calls are extremely similar between most sympatric *Locustella* species), simply didn't bring enough opportunities for such encounters. The sheer number of eyes and ears out on a regular basis, on a figurative hunt for birds, has risen dramatically even in the last two years. In addition, the domino effect was facilitated by the network of WhatsApp and Facebook birding groups where such sightings were discussed at length. This was crucial, as it brought this coveted surprise on the radar of exploring birders.
 

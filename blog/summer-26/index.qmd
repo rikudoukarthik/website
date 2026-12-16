@@ -57,25 +57,29 @@ I won't delve into the technicals of The Boy Who Played the Harp that made it su
 
 And then, Dave dropped. A 10-song tracklist running 47 minutes. For the musically unfamiliar, this is very frugal. No club bangers or radio hits. No titanic features to grab the headlines. Everything about it screamed *intentional*, and the deeply personal concept album did not miss the mark.
 
-![](dave01.jpeg){width="49%"}
+::: {layout-ncol=2}
+![](dave01.jpeg){group="lyrics-1"}
 
-![](dave02.jpeg){width="49%"}
+![](dave02.jpeg){group="lyrics-1"}
 
-![](dave03.jpeg){width="49%"}
+![](dave03.jpeg){group="lyrics-1"}
 
-![](dave04.jpeg){width="49%"}
+![](dave04.jpeg){group="lyrics-1"}
+:::
 
 There's something about Dave that makes me connect on a deeper level with his artistry. Maybe it's how he operates on a high intellect. Maybe it's the fact that we are the same age. Your 20s are the most defining period of your life, and Dave perfectly captures the breadth of its ambit in this album. From the tempests of young love, to the relentless tides of self-doubt and societal pressure, to all-consuming questions of identity, purpose and legacy. The paradigm shifts that accompany your growth from a nobody looking up at the stars, to reaching that same realm which is now home for heartfelt conversation with mentors. All questions and thoughts that my own mind has broken plenty bread with. 
 
 Importantly, he does all this while acknowledging the immortal hypocrisy of humanity; at the end of the day, whether it's the braggadocio in his music or the vanity-ridden sides of his personal life, it's all part of who he is. The album also contains masterclasses in storytelling, including a seminal rap song format in Chapter 16, but each story is also Dave fashioning meaning out of the chaos of life.
 
-![](dave05.jpeg){width="49%"}
+::: {layout-ncol=2}
+![](dave05.jpeg){group="lyrics-2"}
 
-![](dave06.jpeg){width="49%"}
+![](dave06.jpeg){group="lyrics-2"}
 
-![](dave07.jpeg){width="49%"}
+![](dave07.jpeg){group="lyrics-2"}
 
-![](dave08.jpeg){width="49%"}
+![](dave08.jpeg){group="lyrics-2"}
+:::
 
 I have personally always been fascinated by names and their impact on our lives. Too often, we convince ourselves that names are just names, like age is just a number, but I think there is much more to it than we realize. For Dave, his name is now a cornerstone on which an entire philosophy has been forged. Life is but an infinite series of analogies; by seeing in himself King David, and consequently taking on all the cultural and historical weight that comes with that name, he is able to distill his identity, purpose, and meaning. Interestingly, embracing his life as "God's plan" in this way is *not* subservience to destiny; ironically, there is some agency and reassurance it brings that inspires action and perseverance through all the hopelessness, that motivates him to stick to his "path" no matter what happens.
 
@@ -113,12 +117,12 @@ It was only fitting, then, that the first-ever full concert I attended was a Dav
 1. Raindance
 1. Starlight
 
-<iframe width="600" height="350" src="https://www.youtube.com/embed/9h8NDB1nNOg?si=s6Qz60CJHQBIiiN_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{{< video https://youtu.be/9h8NDB1nNOg?si=Qx4X81Uql-ba73J6 >}}
 :::
 
 Reminders are always useful on the journey with intentionality. This time, the reminder came as a powerful album of meaning by another 27-year-old, whose trains of thought often look and sound similar to my own. Most important to Dave was taking his slow, sweet time with this project of substance. His friend said it best: can't rush greatness. 
 
-![In other fragmented news, a potential passion that I am unlikely to end up pursuing. I bought vinyls of both Dave's and J. Cole's albums within days of their release, but I don't have my own player yet. I find this older technology awesome, but internet rabbitholes still haven't been able to help me figure out how it all works.](dave_vinyl.jpg)
+![In other fragmented news, a potential passion that I am unlikely to end up pursuing. I bought vinyls of both Dave's and J. Cole's albums within days of their release, but I don't have my own player yet. I find this older technology awesome, but internet rabbitholes still haven't been able to help me figure out how it all works.](dave_vinyl.jpg){height="500px"}
 
 I hope you have enjoyed getting to meet some of the denizens of my mind from the last so-so. I miss the times when we were able to do this in person, and I look forward to your stories now! 
 

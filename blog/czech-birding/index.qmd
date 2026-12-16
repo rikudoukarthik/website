@@ -11,9 +11,4 @@ listing:
   categories: true
   fields: [image, date, title, description, categories, reading-time]
   max-description-length: 500
-  
-categories:
-  - Birds & birding
-  - Journal
-  - Czechia
 ---

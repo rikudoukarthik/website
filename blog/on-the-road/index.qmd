@@ -1,9 +1,6 @@
 ---
-date: "2020-03-08"
-draft: false
-layout: single
 title: On the road
-slug: on-the-road
+date: "2020-03-08"
 categories:
 - Journal
 - The Road
@@ -27,10 +24,4 @@ Stepping out from the routine, I find a remarkable value in the ephemeral. Being
 
 It is a far-away realm, yet I am at home on the road, helmet-clad.
 
-<br>
-
-<figure>
-    <img src="featured.webp"
-         alt="">
-    <figcaption>Naseer-<i>ikka</i> under a parasol&mdash;Anappara (near Ponmudi)</figcaption>
-</figure>
+![Naseer-*ikka* under a parasol---Anappara (near Ponmudi)](featured.webp)

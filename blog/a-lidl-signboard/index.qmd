@@ -1,9 +1,6 @@
 ---
-date: "2020-08-10"
-draft: false
-layout: single
 title: A Lidl signboard
-slug: a-lidl-signboard
+date: "2020-08-10"
 categories:
 - Journal
 - Numbers
@@ -16,7 +13,9 @@ It was something located around two-thirds of the way between me and the horizon
 
 This in itself is nothing extraordinary, but I was surprised at how sure I was of my guess. I quickly picked up my binoculars and saw that it was indeed Lidl. However, I also saw a Burger King sign right beside it, as well as one of Budějovický Budvar a little ways away, two or three times bigger (and which usually lights up in neon red at night).
 
-<img src="mapy.webp" width="200px" align="right"> 
+::: {style="float: right; margin: 0 1rem 0.75rem 0; width: 30%;"}
+![](mapy.webp)
+:::
 
 Now, keep in mind that the city of České Budějovice lies in a basin and is spread mostly across a plain, and hence is very flat. So the signboard I saw seemed incredibly far away. Also keep in mind that I have never been to Lidl, and have only seen the logo here and there. I wanted to find out how far exactly it was, so I managed to locate the one in question out of the three in the city, and measured the aerial distance to my position.
 

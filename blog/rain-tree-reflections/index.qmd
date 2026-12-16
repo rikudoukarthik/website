@@ -1,19 +1,21 @@
 ---
-date: "2019-03-09"
-draft: false
-description: An old journal entry reflecting on rain trees, numbers and other things. Posted to the blog on 14 July 2025, with only minor proofing done to the original text.
-layout: single
 title: "Rain tree reflections"
-slug: rain-tree-reflections
+date: "2019-03-09"
+description: An old journal entry reflecting on rain trees, numbers and other things. Posted to the blog on 14 July 2025, with only minor proofing done to the original text.
 categories: 
-- Notebooks
+- Journal
+- Numbers
 ---
 
+::: {context-no-dropcap}
 *An old journal entry reflecting on rain trees, numbers and other things. Posted to the blog on 14 July 2025, with only minor proofing done to the original text.*
+:::
 
 ***
 
+::: {context-no-dropcap}
 **18:15, Christ University Main Campus**
+:::
 
 Today I have been pushed to think, rather ponder, on numbers. What exactly was the trigger? Not the astonishing number of students trudging along everyday in the campus. Not the number of books resting in the underexploited library. Not the acreage of land that has been choked to death by tar and concrete, on account of infrastructure and development. Not the number of times the denizens of this institution have to suffer fumigation by mosquito poison. Not the number of leaves being swept away into exile, convicted for vandalising the infrastructure. Not any number of persons' number of achievements or involvements.
 

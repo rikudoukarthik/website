@@ -6,7 +6,9 @@ description: A Janusian pocketbook, dedicated to that little kid
 layout: single
 slug: decade-of-devotion
 categories: 
-- Notebooks
+- Journal
+- Lost
+- One Piece
 ---
 
 A decade ago, I started my undergrad which would go on to be one of the biggest inflection points of my life. There are innumerable things that have changed during this decade, and my noggin is two of them. I've long wished to collate all my avatars from those undergrad years defined in part by a crazy growth spurt. This wish is now fulfilled with this retrospective covering my post-undergrad chapters as well. 

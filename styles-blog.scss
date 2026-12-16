@@ -109,6 +109,7 @@ main.content hr {
   text-align: center;
   margin: 2.25rem 0;
   overflow: visible;
+  opacity: 1;
 }
 
 main.content hr::after {
@@ -119,6 +120,7 @@ main.content hr::after {
   line-height: 1;
   color: $spc-accent;
   padding: 0 0.5rem;
+  opacity: 1;
 }
 
 // remove bottom border line for headers

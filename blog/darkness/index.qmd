@@ -1,16 +1,15 @@
 ---
 date: "2021-01-08"
-draft: false
-layout: single
 title: Darkness
-slug: darkness
 categories:
 - Journal
 - Vehicles
 - Travel
 ---
 
+::: {context-no-dropcap}
 *Posting now this draft which I had left slightly incomplete in 2019. I have retained most of the original essence of the note, only making a few edits and filling in a couple of lines.*
+:::
 
 ***
 

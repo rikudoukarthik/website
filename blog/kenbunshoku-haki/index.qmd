@@ -11,22 +11,17 @@ categories:
 - One Piece
 ---
 
-#### SPOILER WARNING!
+::: {.callout-warning}
+#### SPOILER WARNING! {- .no-anchor}
 
 This blog post contains spoilers for One Piece (Whole Cake Island onwards). Continue reading at your own risk!
-
-***
+:::
 
 I have previously alluded to the interesting perspective of life as a series of chapters or arcs in a shounen anime, and of my own timeskip (see [here](https://kartrick.com/blog/turn-of-year/)). In One Piece, after Luffy's timeskip, he has great adventures with Trafalgar Law, as the two pick a fight with Donquixote Doflamingo whilst on their way to the top brass. But arguably, his first *big* challenge after the timeskip is when he squares off against Charlotte Katakuri in his attempt at rescuing his dear friend from the political manoeuvring and puppetry of the ruthless and power-obsessed madwoman, Big Mom.
 
 The strongest member of the Big Mom Pirates after the captain herself, Katakuri poses an almost insurmountable obstacle. Luffy struggles to keep up with his attacks, as he can predict every single movement of Luffy's and effectively counter it. As the battle progresses, Luffy discovers that Katakuri is using the advanced form of Kenbunshoku Haki (Observation Haki), which allows the user to literally [see a precise mental image](https://onepiece.fandom.com/wiki/Haki/Kenbunshoku_Haki#Future_Vision) of what will happen a short period into the future. As with many advanced powers in the One Piece world, Future Vision cannot be obtained simply by training, and has to be awakened in the heat of extremely trying battle. Luffy eventually awakens this ability himself in this same battle, and joins Katakuri, Kaido and Shanks as one of the only four known users of this advanced ability.
 
-<div style="text-align: center;">
-<figure>
-    <img src="katakuri_futuresight.jpg" align="middle">
-    <figcaption>Katakuri using foresight to avoid enemy attacks.</figcaption>
-</figure>
-</div>
+![Katakuri using foresight to avoid enemy attacks](katakuri_futuresight.jpg)
 
 One the biggest and most complex projects I have been part of has recently drawn to an end. The [State of India's Birds (SoIB) 2023](https://stateofindiasbirds.in/) report---which is a comprehensive assessment of distribution range, trends in abundance, and conservation status, for 942 Indian bird species---was officially [released](https://www.youtube.com/live/gJgXuRPl9vg?si=XMtOT9BxT3jwE-F_&t=344) on 25 August 2023 in Delhi. This was a mammoth endeavour, and was challenging in many different ways, but the aspect I will focus on here is the sheer scale of everything, and how this helped me awaken an advanced ability.
 
@@ -42,41 +37,22 @@ I had come across the `furrr` package several times before, but never gotten aro
 
 `furrr` is a beautiful chimaera of the packages `future` and `purrr`. Sitting in front of my monitor with groggy mind and aching shoulders, I was transported into an anime realm when I started reading about its inner workings. The basic one-two of my newly gained `furrr` power involved me first planning out a future, and then walking my desire across that planned future. 
 
-<div style="text-align: center;">
-<figure>
-    <img src="future-plan.png" align="middle">
-    <figcaption>My newly gained power involved me first planning out a future, and then walking my desire across that planned future.</figcaption>
-</figure>
-</div>
+![My newly gained power involved me first planning out a future, and then walking my desire across that planned future.](future-plan.png){group="haki-steps"}
 
 In other words: first setting up the parallelisation, then iterating the function of interest using `furrr`'s counterpart to `purrr::walk()`. Since any advanced ability (such as advanced Kenbunshoku) is extra draining and demanding to the user, I set up a check to decide whether or not to activate my Future Vision (Walking).
 
-<div style="text-align: center;">
-<figure>
-    <img src="activate-adv-kenbunshoku.png" align="middle">
-    <figcaption>I gained better control over my Haki so that Future Vision only activated when required.</figcaption>
-</figure>
-</div>
+![I gained better control over my Haki so that Future Vision only activated when required.](activate-adv-kenbunshoku.png){group="haki-steps" height="400px"}
 
 I only realised the full scope of this newfound ability when the range maps for all species in the country finished plotting---and it didn't take long. My naive estimate of 9.2 hours was absolutely decimated: all 942 maps were plotted in 19 minutes! I was initially just amused; later, I realised that the problem had now flipped and I now had to catch up with this future-walking and finish the rest of the code in time. Eventually, I was in a daze and felt like I had almost become mad with power!
 
-<div style="text-align: center;">
-<figure>
-    <img src="progress.jpg" align="middle">
-    <figcaption>Walking my desire across the planned future, using my newly gained and ridiculously strong ability.</figcaption>
-</figure>
-</div>
+![Walking my desire across the planned future, using my newly gained and ridiculously strong ability.](progress.jpg){group="haki-steps"}
 
 The strength of Haki varies from user to user. Katakuri's advanced Kenbunshoku was still stronger and more refined than Luffy's, of course. When I moved from testing the new plotting workflow on my laptop to running the full thing on our server, the difference became strikingly obvious. But luckily, the server was on my side, and I watched the progress bar tick and bathed in its glory. 
 
 > I can see a bit into the future, too... I saw that I was going to beat you!
+> 
 > --- Monkey D. Luffy
 
 This power-up made me feel reborn. My new ability to walk the future opens up so many possibilities, and I look forward to mastering it!
 
-<div style="text-align: center;">
-<figure>
-    <img src="featured.jpg" align="middle">
-    <figcaption><a href="https://www.deviantart.com/mada654/art/Katakuri-Vs-Luffy-Snake-Man-765633030">Katakuri Vs Luffy / Snake Man</a>, by mada654 on DeviantArt.</figcaption>
-</figure>
-</div>
+![[Katakuri Vs Luffy / Snake Man](https://www.deviantart.com/mada654/art/Katakuri-Vs-Luffy-Snake-Man-765633030), by mada654 on DeviantArt](featured.jpg)

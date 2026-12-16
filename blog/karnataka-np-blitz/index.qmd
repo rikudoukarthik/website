@@ -1,23 +1,26 @@
 ---
-date: "2017-12-26"
-draft: false
 title: "Karnataka National Park Blitz"
+date: "2017-12-26"
 description: A 3-day winter blitz (23--25 December 2017) on our two Gixxers through the five national parks in Karnataka
-layout: single
-slug: karnataka-np-blitz
 categories: 
 - Notebooks
 - The Road
+- Travel
 ---
 
+::: {context-no-dropcap}
 *Compiled and posted to the blog on 28 July 2026 from old Instagram posts.*
+:::
 
 ***
 
 Just a couple of months after my precious bike, Rogue, was born, I planned a road trip for the winter break with its hero and mentor, Dusty. Arjun and I set off on 23rd December, with our two Gixxers, aiming to cover all five national parks of Karnataka in just 3 days!
 
-![](00_bikes.jpg){width="49%"}
-![](00_selfie.jpg){width="49%"}
+::: {layout-ncol=2}
+![](00_bikes.jpg){group="setting-off"}
+
+![](00_selfie.jpg){group="setting-off"}
+:::
 
 ## Day 1: Bannerghatta & Bandipur
 
@@ -29,9 +32,11 @@ A relatively uneventful day to start with. We covered Bannerghatta in the mornin
 
 We enjoyed the cool winter morning riding through Nagarhole National Park.
 
-![](02_nagarahole_selfie.jpg)
+::: {layout-ncol=2}
+![](02_nagarahole_selfie.jpg){group="nagarahole"}
 
-![](02_nagarahole_bikes.jpg)
+![](02_nagarahole_bikes.jpg){group="nagarahole"}
+:::
 
 Later, somewhere between Nagarhole and Heggadadevana Kote, we encountered one of my favourite roads in the entire trip. Healthy tarmac, no traffic and epic scenes all around. This is what we're in it to win.
 
@@ -43,9 +48,13 @@ Much of the day was then spent in some kind of reverie through lovely country ro
 
 You just know the corners were sexy AF when your tyre be looking like this:
 
-![](05_tyre1.jpg){width="33%"}
-![](05_tyre2.jpg){width="33%"}
-![](05_tyre3.jpg){width="33%"}
+::: {layout-ncol=3}
+![](05_tyre1.jpg){group="tyre"}
+
+![](05_tyre2.jpg){group="tyre"}
+
+![](05_tyre3.jpg){group="tyre"}
+:::
 
 The previous day's mishap snapped us out of our reverie in the late afternoon. But after rushing like crazy to Kudremukh thinking that there's no entry after 6, we found out that you can enter any time. A sigh of relief followed by lots and lots of *bajjis* from a small shop near the entry checkpost.
 
@@ -65,50 +74,61 @@ We started looking for hotels as we approached Murdeshwara, but soon realised we
 
 Final day with 800+ km to go. Anshi remaining. We started early at 0630, and headed straight from Murdeshwara to Karwar beach. At sunrise, we finally enjoyed the amazing sights of the Karnataka coast that we had actually breached the previous night under darkness. The roads were good as well.
 
-![](09_coast1.jpg)
-![](09_coast3.jpg)
+::: {layout-ncol=2}
+![](09_coast1.jpg){group="coast"}
+
+![](09_coast3.jpg){group="coast"}
+:::
 
 We passed by Gokarna on the way, although I didn't think much of it, then finally reached Karwar beach.
 
-![Countless wishes, countless prayers, but how many faiths?](10_karwar1.jpg)
+![](10_karwar2.jpg){group="karwar"}
 
-![](10_karwar2.jpg)
+::: {layout-ncol=2}
+![Countless wishes, countless prayers, but how many faiths?](10_karwar1.jpg){group="karwar"}
 
-![Spreading the Word of Gixxer.](10_karwar_gixxer.jpg)
+![Spreading the Word of Gixxer.](10_karwar_gixxer.jpg){group="karwar"}
+:::
 
 We then left the coast behind and returned to the Western Ghats, ticking off the fifth and final national park on our list!
 
-![](11_anshi.jpg)
+![](11_anshi.jpg){group="anshi-kali"}
 
 What an amazing and breathtaking stretch Anshi (Kali) was! I wished I could get more.
 
-![](11_kali.jpg)
+::: {layout-ncol=2}
+![](11_kali.jpg){group="anshi-kali"}
 
-![](11_kali_selfie.jpg)
+![](11_kali_selfie.jpg){group="anshi-kali"}
+:::
 
 Then, an absurd quest to find a remote spot that Arjun had seen and fallen in love with a couple years prior. With no mobile network and no concrete description of the place, Arjun used his imperfect Kannada to gather some intel from the locals in Joida village. With that and pure instinct, we set off through off-road trails running through the local forests, for what seemed like an eternity. The 500 km separating us from Bangalore kept pressing on our minds, but Arjun was absolutely determined to find the spot again.
 
 Two hours and 20 km of pure off-road trails, with many about-turns, eventually led us to this spot. Our beasts stood proud under the bright sun around 14:30, with beautiful(!) *Chromalaena odorata* bushes on either side, a sight to behold. Arjun already knew we had done it, although this was merely the gateway. 
 
-![](12_joida_entry.jpg)
+![](12_joida_entry.jpg){group="joida"}
 
 And, finally... A desolate landscape with terns courting and flying above us, hundreds and thousands of odonate exoskeletons on dried up stems around us, a flameback calling from behind us, and of course the hundreds of egrets fishing in front of us.
 
-![](12_joida1.jpg)
+![](12_joida1.jpg){group="joida"}
 
 We had finally found it. That feeling of satisfaction and happiness was unmatched. 
 
-![](12_joida2.jpg)
+![](12_joida2.jpg){group="joida"}
 
-!["You're mad, bonkers, completely off your head. But I'll tell you a secret. All the best people are." --- Lewis Carroll. Go Rogue.](12_joida3.jpg)
+::: {layout-ncol=2}
+!["You're mad, bonkers, completely off your head. But I'll tell you a secret. All the best people are." --- Lewis Carroll. Go Rogue.](12_joida3.jpg){group="joida"}
 
-![The dust coating on my bike from this place remained for many days, and I didn't want to wash it.](12_joida4.jpg)
+![The dust coating on my bike from this place remained for many days, and I didn't want to wash it.](12_joida4.jpg){group="joida"}
+:::
 
 And, alas, it was time to pack it up. 
 
-![](12_joida6.jpg)
+::: {layout-ncol=2}
+![](12_joida6.jpg){group="joida"}
 
-![I see fire inside the mountains | I see fire burning the trees | I see fire hollowing souls | Now I see fire blood in the breeze](12_joida5.jpg)
+![I see fire inside the mountains | I see fire burning the trees | I see fire hollowing souls | Now I see fire blood in the breeze](12_joida5.jpg){group="joida"}
+:::
 
 NH7 from Dharwad to Bangalore was brilliant but very dangerous at the same time. It has two kinds of roads one after another. One is very good tarmac with lane divisions, reflectors and all. Very smooth. The second one is bad tarmac with raised and lowered parts here and there, no lane divisions, no reflectors. This is very dangerous as you'll be going at a high speed on the former and suddenly it changes to the latter. You can't even see well enough sometimes cos of the high beams from the opposite lane.
 

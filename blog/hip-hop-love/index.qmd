@@ -17,12 +17,7 @@ categories:
 >
 > --- Lupe Fiasco, Hip-Hop Saved My Life
 
-<div style="text-align: center;">
-<figure>
-    <img src="old-uncompressed-banner.jpg" align="middle">
-    <figcaption>Snowstorm in Baton Rouge, 21 January 2025.</figcaption>
-</figure>
-</div>
+![Snowstorm in Baton Rouge, 21 January 2025](old-uncompressed-banner.jpg)
 
 Although I can recall many days chanting [*apple bottom jeans*](https://www.youtube.com/watch?v=U2waT9TxPU0) and [*crank that*](https://www.youtube.com/watch?v=8UFIYGkROII) on loop as an eight-year-old, it wasn't until I was 13--14 that I started listening to rap music more broadly, in earnest. I had asked a friend for a copy of Pokémon Emerald, and he gave me the emulator setup on a pen drive that, incidentally, also included a bunch of music by Eminem, Akon, Lil Wayne, and others. My rap library very slowly grew through my school days, in which time I would also engage in toxic Eminem vs Lil Wayne debates on Facebook: my edgy teenage self arguing that Weezy was *so much* better than Eminem---not really knowing what I was talking about---whilst bopping to Rap God and MMLP2 behind the keyboard.
 
@@ -55,7 +50,7 @@ This magic is what shapes my taste in poetry, and is also responsible for my dis
 
 I find myself coming back to Richard Feynman often; his brilliant articulation of how two different, perhaps orthogonal, perspectives need not *take away* but can rather *add* to overall beauty:
 
-<div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/55874553?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="Richard Feynman - Ode To A Flower"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
+{{< video https://vimeo.com/55874553 >}}
 
 Rap deepens my endless fascination for words and blows my mind by showing me just how much magic and beauty a single language holds. 
 
@@ -67,23 +62,11 @@ Today I am so smitten by rap music, I have started delving into music theory fro
 
 Here's Mazbou Q demonstrating the popular notion that lyrics in rap act as their own instrument. 
 
-<iframe height="315" width="560" 
-src="https://www.youtube.com/embed/M_Mn7NzM9is" 
-title="YouTube video player" frameborder="0" 
-allow="accelerometer; autoplay; clipboard-write; encrypted-media;
-gyroscope; picture-in-picture;
-web-share"
-allowfullscreen></iframe>
+{{< video https://youtube.com/watch?v=M_Mn7NzM9is >}}
 
 It is the specific patterning of lyrics with the music that comprises *flow*: how syllables have been combined with musical notes, how they are stressed and unstressed, and how they are placed in relation to the underlying musical measure. Naturally, other elements such as rhyme and cadence also affect flow and, in the best cases, create beautiful synergy. Here's a bonus example illustrating the rhythmic technique Eminem used in Gnat, where the flow is emphasised by his assonance and matching stressed cadence (notice the accented *o* sounds):
 
-<iframe height="315" width="560" 
-src="https://www.youtube.com/embed/ALySO9XhrC4" 
-title="YouTube video player" frameborder="0" 
-allow="accelerometer; autoplay; clipboard-write; encrypted-media;
-gyroscope; picture-in-picture;
-web-share"
-allowfullscreen></iframe>
+{{< video https://youtube.com/watch?v=ALySO9XhrC4 >}}
 
 A final callback to Feynman: there are so many dimensions to rap music, and learning more about the complexities *only adds* to its beauty. Not only have I been learning music theory through rap, but I've also begun to appreciate other genres better. Legends like [Harry Mack](https://youtu.be/84Ex2iEIHHg?si=HVqK46RzzUJMEZVL&t=144)[^6] have also inspired me to look further into the history of rap, such as its deep connections to jazz and the broader Black American culture, and improvisation as an art form and the technicality of it, among other things.
 
@@ -93,15 +76,9 @@ It is February 2025, and I have moved to the United States for my PhD. Here, it 
 
 The social messaging is lost on the right crowd, as expected. There is sweet irony in society reacting in exactly the same way that Uncle Samuel Jackson preempted, and in their whining about lack of diversity in the all-black performance just days after hailing [Trump's executive order that ended DEI programmes](https://www.whitehouse.gov/presidential-actions/2025/01/ending-radical-and-wasteful-government-dei-programs-and-preferencing/). Nevertheless, the message *has* reached many new welcoming audiences, loud and clear. 
 
-<div style="text-align: center;">
-<figure>
-    <img src="kdot-humble-superbowl.avif" align="middle">
-    <figcaption>The heart of America says, to an audience that held the 47th president, <i>"sit down, be humble"</i>. <a href="https://youtu.be/KDorKy-13ak?si=KGnrAvjAwRhBXZ-A">Kendrick Lamar's Super Bowl LIX Halftime Show</a>, highly recommend.</figcaption>
-</figure>
-</div>
+![The heart of America says, to an audience that held the 47th president, *"sit down, be humble"*. [Kendrick Lamar's Super Bowl LIX Halftime Show](https://youtu.be/KDorKy-13ak?si=KGnrAvjAwRhBXZ-A), highly recommend.](kdot-humble-superbowl.avif)
 
 This inherently is nothing new; rap has always been a sounding board for the heartbeat of today, a voice for the otherwise silenced, a medium for social commentary and rebellion, an artistic tool for expressing revolutionary ideas. And I fucking love it. I am grateful and happy to be part of this culture. The culture that gives me warmth, meaning, and hope.
-
 
 > It is very important to understand that music, like all art regardless of its form, is ideological. That is, it reflects or transmits certain political, class, and national interests. A creative and revolutionary music, however, is more than just reflective, but criticizes the very social substance of the society, and ultimately contributes towards giving direction to the social reconstruction of that society.
 >

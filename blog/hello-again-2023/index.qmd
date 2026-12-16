@@ -11,15 +11,13 @@ categories:
 - One Piece
 ---
 
-[Hello](https://kartrick.com/blog/hello/) again!
+Hello [again](https://kartrick.com/blog/hello/)!
 
 It's been close to two years now since I last posted on my blog. Naturally, a lot has changed.
 
 First of all, more than 11 years after I first registered with WordPress, I have decided to move on. This decision had been made quite some time ago, as I became increasingly fascinated with [Markdown](https://en.wikipedia.org/wiki/Markdown), and parallelly with [R](https://en.wikipedia.org/wiki/R_(programming_language)). My first leap into the world of RMarkdown was [creating my CV](https://github.com/rikudoukarthik/vitae/blob/main/CV.Rmd), whereas more recently I use it to make most of [my slide decks](https://kartrick.com/slides/) as well. 
 
-```{r xaringan, echo=FALSE}
-knitr::include_url("https://slides.yihui.org/xaringan/#41")
-```
+{{< revealjs "https://slides.yihui.org/xaringan/#41" full-screen-link="false" >}}
 
 Migrating an entire blog, albeit with very few posts, wound up being quite the task---if you're at all familiar with anything R, lRning curves are steep! Long story short, it took me a while to learn how website-building using RMarkdown works, and to migrate all my blog posts here while also adding more elements to turn the erstwhile blog into a website.
 
@@ -31,9 +29,4 @@ Although I'm still as lost as I was in the larger scheme of things, it feels as 
 
 Until next time.
 
-<div style="text-align: center;">
-<figure>
-    <img src="featured.jpeg" alt="Moving in a channel of entropy" width="500" align="middle">
-    <figcaption>Source: [Bing Image Creator](https://www.bing.com/images/create/zoomed-out-back-view2c-someone-sitting-with-popcorn/6420522ed9ab40de90c21f2de2138d05?id=efUlymtP6pZRjQvC5vY5pg%3d%3d&view=detailv2&idpp=genimg&FORM=GCRIDP&ajaxhist=0&ajaxserp=0)</figcaption>
-</figure>
-</div>
+![Source: [Bing Image Creator](https://www.bing.com/images/create/zoomed-out-back-view2c-someone-sitting-with-popcorn/6420522ed9ab40de90c21f2de2138d05?id=efUlymtP6pZRjQvC5vY5pg%3d%3d&view=detailv2&idpp=genimg&FORM=GCRIDP&ajaxhist=0&ajaxserp=0)](featured.jpeg){fig-alt="Moving in a channel of entropy" height="400px"}
