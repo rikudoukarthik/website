@@ -41,6 +41,8 @@ $font-family-sans-serif: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
 $headings-font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
 // or Switzer, Satoshi
 // $headings-font-weight: 600;
+$font-family-monospace: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+$font-family-code: $font-family-monospace;
 
 
 /*-- scss:rules --*/
@@ -50,7 +52,7 @@ $headings-font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
-  src: url('fonts/Inter-VariableFont_opsz,wght.ttf') format('truetype');
+  src: url('/fonts/Inter-VariableFont_opsz,wght.ttf') format('truetype');
 }
 
 @font-face {
@@ -58,7 +60,24 @@ $headings-font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   font-style: italic;
   font-weight: 100 900;
   font-display: swap;
-  src: url('fonts/Inter-Italic-VariableFont_opsz,wght.ttf') format('truetype');
+  src: url('/fonts/Inter-Italic-VariableFont_opsz,wght.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Fira Code';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url('/fonts/FiraCode-VariableFont_wght.ttf') format('truetype');
+}
+
+code, pre, kbd, samp, .sourceCode {
+  font-family: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+// enable Fira Code's ligatures for code
+code, pre, .sourceCode {
+  font-variant-ligatures: normal;
+  font-feature-settings: "liga" 1, "calt" 1;
 }
 
 // Hugo Apéro Styling Touches (All-caps navbar, blockquotes, code blocks)
