@@ -1,28 +1,50 @@
 ---
-commentable: false
-date: "2022-08-04"
-draft: false
-editable: false
-# header:
-#   caption: ""
-#   image: ""
-share: false
-title: "Made with 💛"
+title: "Colophon"
+description: "About this site"
 ---
 
-## Made with Hugo Apéro and blogdown
+## Made with &#9829; and {{< iconify simple-icons:quarto aria-hidden="true" >}}
 
-Made with <span xmlns:dct="http://purl.org/dc/terms/" property="dct:title"><a xmlns:dct="http://purl.org/dc/terms/" href="https://github.com/hugo-apero/" rel="dct:source">Hugo Apéro</a></span>, which is based on <span xmlns:dct="http://purl.org/dc/terms/" property="dct:title"><a xmlns:dct="http://purl.org/dc/terms/" href="https://github.com/formspree/blogophonic-hugo" rel="dct:source">Blogophonic</a></span> by <a xmlns:cc="http://creativecommons.org/ns#" href="https://formspree.io" property="cc:attributionName" rel="cc:attributionURL">Formspree</a>.
-Powered by [blogdown](https://pkgs.rstudio.com/blogdown/) and built by [Hugo](http://gohugo.io/).
+This website is built using [{{< iconify simple-icons:quarto aria-hidden="true" >}} Quarto](https://quarto.org){target="_blank" rel="noopener noreferrer"}, an open-source publishing system that blends the powers of Pandoc markdown writing, $\LaTeX$-like typesetting, and {{< iconify simple-icons:r >}} R and {{< iconify simple-icons:python >}} Python coding. This offers me maximum flexibility and freedom while remaining within familiar and favourite technical realms. The source code for this blog can be found online [here on {{< iconify simple-icons:github >}} GitHub](https://github.com/rikudoukarthik/website).
 
-The source code for this blog can be found online <a href="https://github.com/rikudoukarthik/website">here on GitHub <i class="fab fa-github"><span class="sr-only">GitHub</span></i></a>.
+### License
 
-## License
+My website is released under a [CC BY-NC-SA 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/) {{< iconify fa6-brands:creative-commons title="Creative Commons" label="Creative Commons" >}} {{< iconify fa6-brands:creative-commons-by title="Attribution" label="Attribution" >}} {{< iconify fa6-brands:creative-commons-nc title="NonCommercial" label="NonCommercial" >}} {{< iconify fa6-brands:creative-commons-sa title="ShareAlike" label="ShareAlike" >}}. Unless otherwise specified, code presented in [blog posts](/blog/) is released under the [MIT license](https://opensource.org/licenses/MIT).
 
-My [blog posts](/blog/) are released under a [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/).
+### Typography
 
-<center>
-<i class="fab fa-creative-commons fa-2x"></i><i class="fab fa-creative-commons-by fa-2x"></i><i class="fab fa-creative-commons-sa fa-2x"></i>
-</center>
+All fonts are open-source, and obtained via [Google Fonts](https://fonts.google.com/). 
 
-Unless otherwise specified, code presented in [blog posts](/blog/) are released under the [MIT license](https://opensource.org/licenses/MIT).
+1. Sans-serif throughout the website is **Inter** by Rasmus Andersson
+1. Serif in the blog is **Libertinus Serif** by Philipp H Poll (nice lining figures and kerning; ht [Sailee Sakhalkar](https://saileesakhalkar.wordpress.com/) for introducing me to the older Linux Libertine)
+1. Monospace for code is **Fira Code** by The Mozilla Foundation, Telefonica SA and Nikita Prokopov (fun ligatures)
+
+### Icons
+
+The site uses icons from a bunch of icon sets, including the Bootstrap and Font Awesome that ship natively with {{< iconify simple-icons:quarto aria-hidden="true" >}} Quarto, and others collected in the Quarto extension [iconify](https://m.canouil.dev/quarto-iconify/) by Mickaël Canouil.
+
+For the logo, I am using a simple vector image of the Japanese kanji *ai* 愛 which means "love". I drew inspiration for this from [Gaara](https://naruto.fandom.com/wiki/Gaara#Appearance), who carved this tattoo on his forehead in his journey towards self-love.
+
+### Other
+
+The Quarto extension [embedio](https://quarto.thecoatlessprofessor.com/embedio/) enables the incorporation of different file types directly into my webpages by using Quarto’s shortcode mechanism. 
+
+Homepage photo by Kaushik Sarkar.
+
+### Inspiration
+
+I've drawn inspiration for my website design from a bunch of places over many years. In no particular order, an incomplete list:
+
+1. [Yihui Xie](yihui.org)
+1. [Yusuf Taleb](https://www.yusuftaleb.com/)
+1. [Mickaël Canouil](https://mickael.canouil.fr/)
+1. [GK Lab at LSU](https://gklab.org/)
+1. [Sailee Sakhalkar](https://saileesakhalkar.wordpress.com/)
+1. [Nicola Rennie](https://nrennie.rbind.io/)
+1. [Monica Thieu](https://www.monicathieu.com/)
+1. [Garrick Aden-Buie](https://www.garrickadenbuie.com/)
+1. [Alison Hill](https://www.apreshill.com/)
+
+## Changelog
+
+During 2023--2026, this website ran on [Hugo Apéro](https://github.com/hugo-apero/), which is built by [Hugo](http://gohugo.io/), powered by [blogdown](https://pkgs.rstudio.com/blogdown/), and based on [Blogophonic](https://github.com/formspree/blogophonic-hugo) by [Formspree](https://formspree.io). In late 2026, I finally bit the bullet and migrated the blog from blogdown ([R Markdown](https://rmarkdown.rstudio.com/)) to the more modern and capable {{< iconify simple-icons:quarto aria-hidden="true" >}} Quarto.

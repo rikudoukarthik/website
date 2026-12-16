@@ -121,7 +121,9 @@ If you’re interested in seeing more of my other exploits online, do check out 
 
 ***
 
-{{< iconify fa6-solid champagne-glasses >}} Thanks for visiting my page! Check out more:
+{{< iconify fa6-solid champagne-glasses >}} Thanks for visiting my page! 
+
+See technical info about the site [here](/colophon.qmd), or check out more of my stuff:
 
 ***
 
