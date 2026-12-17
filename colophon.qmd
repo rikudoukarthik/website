@@ -1,0 +1,54 @@
+---
+title: "Colophon"
+description: "About this site"
+---
+
+## Made with &#9829; and {{< iconify simple-icons:quarto aria-hidden="true" >}}
+
+This website is built using [{{< iconify simple-icons:quarto aria-hidden="true" >}} Quarto](https://quarto.org){target="_blank" rel="noopener noreferrer"}, an open-source publishing system that blends the powers of Pandoc markdown writing, $\LaTeX$-like typesetting, and {{< iconify simple-icons:r >}} R and {{< iconify simple-icons:python >}} Python coding. This offers me maximum flexibility and freedom while remaining within familiar and favourite technical realms. The source code for this blog can be found online [here on {{< iconify simple-icons:github >}} GitHub](https://github.com/rikudoukarthik/website).
+
+### License
+
+My website is released under a [CC BY-NC-SA 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/) {{< iconify fa6-brands:creative-commons title="Creative Commons" label="Creative Commons" >}} {{< iconify fa6-brands:creative-commons-by title="Attribution" label="Attribution" >}} {{< iconify fa6-brands:creative-commons-nc title="NonCommercial" label="NonCommercial" >}} {{< iconify fa6-brands:creative-commons-sa title="ShareAlike" label="ShareAlike" >}}. Unless otherwise specified, code presented in [blog posts](/blog/) is released under the [MIT license](https://opensource.org/licenses/MIT).
+
+### Typography
+
+All fonts are open source, and obtained via [Google Fonts](https://fonts.google.com/). 
+
+1. Sans-serif throughout the website is **Inter** by Rasmus Andersson
+1. Serif in the blog is **Libertinus Serif** by Philipp H Poll (nice lining figures and kerning; ht [Sailee Sakhalkar](https://saileesakhalkar.wordpress.com/) for introducing me to the older Linux Libertine)
+1. Monospace for code is **Fira Code** by The Mozilla Foundation, Telefonica SA and Nikita Prokopov (fun ligatures)
+
+### Icons
+
+The site uses icons from a bunch of icon sets, including the Bootstrap and Font Awesome that ship natively with {{< iconify simple-icons:quarto aria-hidden="true" >}} Quarto, and others collected in the Quarto extension [`iconify`](https://m.canouil.dev/quarto-iconify/) by Mickaël Canouil.
+
+For my logo, I am using a simple vector image of the Japanese kanji *ai* 愛 which means "love". I drew inspiration for this from [Gaara](https://naruto.fandom.com/wiki/Gaara#Appearance), who carved this tattoo on his forehead in his journey towards self-love.
+
+### Other
+
+The Quarto extension [`embedio`](https://quarto.thecoatlessprofessor.com/embedio/) enables the incorporation of different file types directly into my webpages by using Quarto’s shortcode mechanism. 
+
+Homepage photo taken by Kaushik Sarkar.
+
+### Inspiration
+
+I've drawn inspiration for my website design from a bunch of places over many years. In no particular order, an incomplete list:
+
+1. [Yihui Xie](yihui.org)
+1. [Yusuf Taleb](https://www.yusuftaleb.com/)
+1. [Mickaël Canouil](https://mickael.canouil.fr/)
+1. [GK Lab at LSU](https://gklab.org/)
+1. [Sailee Sakhalkar](https://saileesakhalkar.wordpress.com/)
+1. [Nicola Rennie](https://nrennie.rbind.io/)
+1. [Monica Thieu](https://www.monicathieu.com/)
+1. [Garrick Aden-Buie](https://www.garrickadenbuie.com/)
+1. [Alison Hill](https://www.apreshill.com/)
+
+## Changelog
+
+During 2022--2026, this website ran on [Hugo Apéro](https://github.com/hugo-apero/), which is built by [Hugo](http://gohugo.io/), powered by [blogdown](https://pkgs.rstudio.com/blogdown/), and based on [Blogophonic](https://github.com/formspree/blogophonic-hugo) by [Formspree](https://formspree.io). In late 2026, I finally bit the bullet and migrated the blog from blogdown ([R Markdown](https://rmarkdown.rstudio.com/)) to the more modern and capable {{< iconify simple-icons:quarto aria-hidden="true" >}} Quarto. See this previous version of the website, as archived in August 2026 (imperfectly, without all the correct formatting and images) on the [Wayback Machine](https://web.archive.org/web/20260808122315/https://kartrick.com/).
+
+Before [formalising into a full website](/blog/hello-again-2023/) using blogdown in 2023, I had numerous blogs on both Blogspot and Wordpress over the years. Most of these are still up to this day, because it's fun to look back every now and then at all the cringe. 
+
+As the site (post--2023 migration) is open source, the entire detailed changelog can be viewed in the [GitHub commit history](https://github.com/rikudoukarthik/website/commits/main). Or, view the GitHub release of the [final blogdown version](https://github.com/rikudoukarthik/website/releases/tag/v1.9) or the [first stable version](https://github.com/rikudoukarthik/website/releases/tag/v1.0). 

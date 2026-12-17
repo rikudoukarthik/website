@@ -1,0 +1,284 @@
+/*-- scss:defaults --*/
+
+// Gemini-assisted code that merged previous 2 SCSS files from Hugo Apero
+
+// 1. Silvia-Hex Color Palette (legacy of original Hugo Apero)
+// https://www.realtimecolors.com/?colors=121c21-f7f5ed-d3c392-c9e0e8-f1d5da&fonts=Inter-Inter
+// https://coolors.co/palette/a4243b-d8c99b-d8973c-bd632f-273e47
+$spc-text-muted: #243942; // hsl(198, 29, 20)  // for main text
+$spc-text: #1b2a31; // hsl(200, 29, 15)  // for headings
+$spc-bg-dark: #d3c392; // hsl(45, 42, 70) 
+$spc-bg: #e8e1c9; // hsl(46, 40, 85) 
+$spc-bg-light: #f7f5ed; // hsl(48, 38, 95) 
+$spc-primary: #195167; // hsl(197, 61, 25)
+$spc-primary-light: #c9e0e8; // hsl(195, 40, 85)
+$spc-accent: #953244; // hsl(349, 50, 39)
+$spc-accent-light: #e4afb8; // hsl(350, 50, 79)
+$spc-secondary: #cd9547; // hsl(35, 57, 54)
+$spc-secondary-light: #e2c398; // hsl(35, 56, 74)
+
+// 2. Map to Quarto / Bootstrap 5 Variables
+$primary: $spc-primary;
+$secondary: $spc-accent;
+$body-bg: $spc-bg;
+$body-color: $spc-text-muted;
+$headings-color: $spc-text;
+$link-color: $spc-accent;
+$link-hover-color: $spc-accent-light;
+
+// Navbar & Footer
+$navbar-bg: $spc-bg;
+$navbar-fg: $spc-primary;
+$navbar-hl: $spc-bg-dark;
+$footer-bg: $spc-bg;
+$footer-fg: $spc-text-muted;
+
+// Buttons & Borders
+$border-color: $spc-bg-dark;
+
+// Typography
+$font-family-sans-serif: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+$headings-font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+// or Switzer, Satoshi
+// $headings-font-weight: 600;
+$font-family-monospace: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+$font-family-code: $font-family-monospace;
+
+
+/*-- scss:rules --*/
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/Inter-VariableFont_opsz,wght.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/Inter-Italic-VariableFont_opsz,wght.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Fira Code';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url('/fonts/FiraCode-VariableFont_wght.ttf') format('truetype');
+}
+
+code, pre, kbd, samp, .sourceCode {
+  font-family: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+// enable Fira Code's ligatures for code
+code, pre, .sourceCode {
+  font-variant-ligatures: normal;
+  font-feature-settings: "liga" 1, "calt" 1;
+}
+
+// Hugo Apéro Styling Touches (All-caps navbar, blockquotes, code blocks)
+.navbar-nav .nav-link {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: $spc-primary;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: $spc-bg-dark;
+}
+
+// sidebar in About to be different colour
+.quarto-about-trestles .about-entity {
+  background-color: $spc-bg-dark; 
+  padding: 1.5rem 1rem;
+  border-radius: 0.75rem;
+  border-right: none !important;
+}
+// without accent colour border line
+.quarto-about-trestles .about-contents {
+  border-left: none !important;
+  border-right: none !important;
+}
+
+// Force full-width rows for the top two personal links (pronunciation + CV)
+.quarto-about-trestles .about-link[href="#pronounce"],
+.quarto-about-trestles .about-link[href*="CV_"] {
+  flex-basis: 50%;
+  width: fit-content;
+  margin-left: 20%;
+  margin-right: 20%;
+  justify-content: center;
+}
+
+// adjust width
+.about-entity,
+.about-sidebar {
+  flex: 0 0 300px; // Adjust this width as needed
+  max-width: 300px;
+  width: 300px;
+}
+
+// Keep mobile/narrow screens stacked cleanly
+@media (max-width: 767.98px) {
+  .about-entity,
+  .about-sidebar {
+    flex: 1 1 100%;
+    max-width: 100%;
+    width: 100%;
+  }
+}
+
+// about link buttons/pills
+.about-entity .about-links .about-link {
+  background-color: $spc-bg-dark;
+  color: $spc-primary;
+  border: 1px solid $spc-bg;
+  border-radius: 4px;
+  
+  .about-link-text, i, svg, .iconify {
+    color: $spc-primary;
+  }
+  
+  &:hover,
+  &:focus-visible {
+    background-color: $spc-bg-light;
+    color: $spc-primary;
+    border-color: $spc-primary;
+    
+    .about-link-text, i, svg, .iconify {
+      color: $spc-bg;
+    }
+  }
+}
+
+// General .btn styling fallback for non-primary buttons on home/about pages
+.btn:not(.btn-primary):not(.btn-outline-primary) {
+  background-color: $spc-bg-dark;
+  color: $spc-primary;
+  border: 1px solid $spc-bg;
+
+  &:hover,
+  &:focus-visible {
+    background-color: $spc-bg-light;
+    color: $spc-primary;
+    border-color: $spc-primary;
+  }
+}
+
+
+// Category Pills & Listing Category Sidebar
+.quarto-category, .listing-category {
+  background-color: $spc-bg;
+  color: $spc-text-muted;
+  border: 1px solid rgba($spc-bg-dark, 0.3);
+  border-radius: 4px;
+  transition: all 0.15s ease;
+
+  &:hover {
+    background-color: $spc-bg-dark;
+    color: $spc-text-muted;
+    border-color: $spc-bg-light;
+  }
+}
+
+.quarto-listing-category .category.active {
+  color: $spc-primary;
+  font-weight: 600;
+
+  &:hover {
+    color: $spc-primary-light;
+  }
+}
+
+// Blockquotes & Captions
+blockquote, .blockquote {
+  border-left: 3px solid $spc-accent;
+  background-color: rgba($spc-bg-dark, 0.6);
+  color: $spc-text-muted;
+  padding: 0.75rem 1.25rem;
+  font-size: 0.98rem;
+  line-height: 1.3;
+}
+
+figcaption, .figure-caption {
+  color: rgba($spc-text-muted, 0.9);
+  font-size: 0.85rem;
+}
+
+// Callout Backgrounds
+// .callout {
+//   background-color: $spc-bg-light;
+//   border-color: rgba($spc-primary, 0.25);
+// }
+
+// Table & Listing Dividers
+.quarto-listing-default .quarto-post,
+.table {
+  border-color: $spc-bg-dark;
+}
+
+
+// panelset
+
+.panel-tabset {
+
+  .nav-link {
+    color: $spc-text;
+    border: 1px solid transparent;
+
+    &:hover {
+      color: $spc-text-muted;
+      border-color: $spc-primary;
+    }
+
+    &.active {
+      color: $spc-primary;
+      font-weight: 600;
+    }
+  }
+
+  .tab-content {
+    padding: 1rem 1.25rem;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+  }
+}
+
+
+// match "title banner" formatting with normal text formatting
+
+// Match standard title and description colors (including when title-block-banner: true)
+.quarto-title-banner .title, .quarto-title-block .title, h1.title {
+  color: $spc-text;
+}
+
+.quarto-title-banner .description, .quarto-title-banner .subtitle,
+.quarto-title-block .description, .quarto-title-block .subtitle,
+.quarto-title-banner p, .quarto-title-block p:not(.quarto-category) {
+  color: $spc-text-muted;
+}
+
+// Keep links inside the description clearly styled as links
+.quarto-title-banner .description a, .quarto-title-block .description a {
+  color: $link-color;
+}
+
+// border and padding for metadata below title (author, date, etc.)
+.quarto-title-meta {
+ border-top: none;
+ border-bottom: 1px solid $spc-bg-dark;
+ padding: 0.75rem 0;
+}
+
+// padding below title in title block/banner
+.quarto-title-banner .quarto-title h1.title,
+.quarto-title-banner .quarto-title .title,
+.quarto-title-block .quarto-title h1.title,
+.quarto-title-block .quarto-title .title {
+  margin-bottom: 1.5rem;
+}

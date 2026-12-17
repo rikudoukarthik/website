@@ -1,0 +1,34 @@
+---
+title: "The Page of Six Paths"
+description: |
+  Welcome to my blog! I like to think of the blog as a high-level journal of my life, which explains why most posts are assigned the "Journals" category. I have had several blogs in the past, under various names. The latest before this one was called The Page of Six Paths---on brand with my widespread internet username *rikudoukarthik* (read the lore [here](https://naruto.fandom.com/wiki/Hagoromo_%C5%8Ctsutsuki))---and I decided to keep the name. Don't hesitate to share your thoughts on any post!
+
+  [Subscribe via RSS](index.xml)
+
+comments: false
+listing:
+  contents: 
+    - "."
+    - "!czech-birding/index.qmd" # ignore series landing page on blog listing
+  sort: "date desc"
+  type: default
+  image-align: left
+  categories: true
+  fields: [image, date, title, description, categories, reading-time]
+  feed: true
+  max-description-length: 500
+page-layout: full
+title-block-banner: true
+format:
+  html:
+    theme:
+      - cosmo
+      - ../styles.scss
+      - ../styles-blog.scss
+    page-layout: full
+    grid:
+      body-width: 700px
+    toc: true
+    toc-location: left
+    
+---

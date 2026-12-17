@@ -1,0 +1,68 @@
+---
+title: "Karthik Thrikkadeeri"
+subtitle: "PhD Student @ Louisiana State University"
+image: img/DP_2022-08.jpg
+about:
+  template: jolla
+  image-shape: round
+  image-width: 25em
+  links:
+      
+    - text: "{{< iconify simple-icons:googlescholar title='Google Scholar' label='Google Scholar' >}}" # title is mouseover
+      aria-label: Google Scholar # screenreader
+      href: "https://scholar.google.com/citations?user=rGqtkNgAAAAJ&hl=en"
+      target: _blank # open in new tab
+      rel: noopener noreferrer me
+      
+    - text: "{{< ai orcid title='ORCiD' label='ORCiD' >}}"
+      aria-label: ORCiD
+      href: "https://orcid.org/0000-0003-2863-5879"
+      target: _blank # open in new tab
+      rel: noopener noreferrer me
+      
+    - text: "{{< iconify octicon:mark-github-16 title='GitHub' label='GitHub' >}}"
+      aria-label: GitHub
+      href: "https://github.com/rikudoukarthik/"
+      target: _blank # open in new tab
+      rel: noopener noreferrer
+      
+    - text: "{{< ai stackoverflow title='StackOverflow' label='StackOverflow' >}}"
+      aria-label: StackOverflow
+      href: "https://stackoverflow.com/users/13000254/karthik-thrikkadeeri"
+      target: _blank # open in new tab
+      rel: noopener noreferrer
+      
+    - text: '{{< iconify bi:binoculars-fill title="eBird" label="eBird" >}}'
+      href: "https://ebird.org/profile/ODQxNTky/world"
+      target: _blank
+      rel: noopener noreferrer me
+      aria-label: eBird
+      
+    - text: "{{< ai inaturalist title='iNaturalist' label='iNaturalist' >}}"
+      aria-label: iNaturalist
+      href: "https://www.inaturalist.org/people/337978"
+      target: _blank # open in new tab
+      rel: noopener noreferrer me
+      
+    - text: '{{< iconify fa6-brands:youtube title="YouTube" label="YouTube" >}}'
+      href: "https://www.youtube.com/@rikudoukarthik"
+      target: _blank
+      rel: noopener noreferrer me
+      aria-label: YouTube channel
+      
+    - text: '{{< iconify simple-icons:thestorygraph title="The StoryGraph" label="The StoryGraph" >}}'
+      href: "https://app.thestorygraph.com/profile/kartrick"
+      target: _blank
+      rel: noopener noreferrer me
+      aria-label: The Storygraph
+      
+    - text: "{{< iconify fa7-brands:bluesky title='BlueSky' label='BlueSky' >}}"
+      href: https://bsky.app/profile/kartrick.bsky.social
+      target: _blank # open in new tab
+      rel: noopener noreferrer
+      aria-label: Bluesky
+---
+
+I am a researcher interested in birds and other organisms and their relationship with the environment and landscape. Beyond profession, birdwatching occupies a prominent role in my life and is much more than a hobby. I am also passionate about writing, especially poetry. I am currently in the process of structuring a framework for my life comprising these central interests of mine.
+
+[About me &rarr;](about.qmd){.btn .btn-outline-primary .rounded-pill .btn-sm}
