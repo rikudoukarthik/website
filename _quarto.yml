@@ -74,7 +74,7 @@ website:
         text: Contact
       - icon: rss
         aria-label: RSS
-        href: blog.xml
+        href: blog/index.xml
 
   comments:
     utterances:
