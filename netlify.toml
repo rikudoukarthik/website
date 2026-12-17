@@ -1,18 +1,8 @@
 [build]
   command = "quarto render"
-  publish = "_site"
 
 [[plugins]]
   package = "@quarto/netlify-plugin-quarto"
-
-[context.branch-deploy]
-  command = "quarto render"
-
-[context.deploy-preview]
-  command = "quarto render"
-
-[context.production]
-  command = "quarto render"
 
 [[redirects]]
   from = "https://kartrick.rbind.io/*"
